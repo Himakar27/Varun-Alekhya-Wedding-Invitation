@@ -2285,14 +2285,14 @@ body[data-theme-mode="dark"] .card-vratham {
         height: 78px !important;
     }
     .vratham-grand-title {
-        font-size: 1.25rem !important;
+        font-size: clamp(1.4rem, 2.8vw, 1.85rem) !important;
     }
     .vratham-en-title {
-        font-size: 0.74rem !important;
+        font-size: 0.92rem !important;
         margin: 1px auto !important;
     }
     .vratham-sub-line {
-        font-size: 0.72rem !important;
+        font-size: 0.92rem !important;
         margin: 0 auto 3px !important;
     }
     .vratham-event-highlights {
@@ -2462,10 +2462,11 @@ body[data-theme-mode="dark"] .v-crest-gem {
 
 .vratham-grand-title {
     margin: 0 auto 1px;
-    font-size: clamp(1.35rem, 2.8vw, 1.65rem) !important;
+    font-family: var(--font-royal-title) !important;
+    font-size: clamp(1.4rem, 2.8vw, 1.85rem) !important;
     font-weight: 800 !important;
-    line-height: 1.2;
-    letter-spacing: 0.5px;
+    line-height: 1.25 !important;
+    letter-spacing: 0.5px !important;
     background: linear-gradient(135deg, #780016 0%, #991B1B 35%, #B45309 75%, #D97706 100%) !important;
     -webkit-background-clip: text !important;
     -webkit-text-fill-color: transparent !important;
@@ -2515,10 +2516,10 @@ body[data-theme-mode="dark"] .vratham-en-title {
 }
 
 .vratham-sub-line {
-    font-size: 0.80rem !important;
+    font-size: 0.92rem !important;
     color: #475569 !important;
-    font-weight: 600;
-    margin: 0 auto 6px;
+    font-weight: 500;
+    margin: 0 auto 12px !important;
 }
 
 body[data-theme-mode="dark"] .vratham-sub-line {
@@ -2578,9 +2579,9 @@ body[data-theme-mode="dark"] .vratham-icon-badge {
 }
 
 .vratham-hl-text {
-    font-size: clamp(0.84rem, 1.6vw, 0.94rem) !important;
-    font-weight: 700;
-    letter-spacing: 0.3px;
+    font-size: clamp(0.94rem, 1.9vw, 1.08rem) !important;
+    font-weight: 700 !important;
+    letter-spacing: 0.3px !important;
     color: #1E293B;
 }
 
@@ -3270,8 +3271,8 @@ body[data-theme-mode="dark"] .muhurtham-datetime-highlight,
 }
 
 .dt-text {
-    font-size: clamp(0.85rem, 1.6vw, 0.98rem);
-    font-weight: 600;
+    font-size: clamp(0.94rem, 1.9vw, 1.08rem) !important;
+    font-weight: 700 !important;
     color: #FFFBEB;
     letter-spacing: 0.3px;
     white-space: nowrap !important;
@@ -4377,8 +4378,8 @@ body[data-theme-mode="dark"] .chip-dress-glam {
 /* Blessing & Relatives Ending Text */
 .family-footer-desc {
     font-family: var(--font-telugu), var(--font-ui), sans-serif;
-    font-size: clamp(0.85rem, 1.8vw, 0.95rem);
-    line-height: 1.45;
+    font-size: 0.92rem !important;
+    line-height: 1.45 !important;
     color: #78350F;
     margin: 0;
     font-weight: 500;
@@ -4396,8 +4397,8 @@ body[data-theme-mode="dark"] .chip-dress-glam {
         font-size: 1.28rem;
     }
     .family-footer-desc {
-        font-size: 0.88rem;
-        line-height: 1.6;
+        font-size: 0.92rem !important;
+        line-height: 1.45 !important;
     }
     .overlap-sun-sphere {
         width: 140px;
@@ -4470,11 +4471,11 @@ body[data-theme-mode="dark"] .chip-dress-glam {
 }
 
 .family-lineage-highlight-title {
-    font-family: 'Marcellus', 'Playfair Display', var(--font-royal-title);
-    font-size: clamp(1rem, 2.4vw, 1.42rem) !important;
-    font-weight: 600;
-    line-height: 1.42;
-    margin: 0;
+    font-family: var(--font-royal-title) !important;
+    font-size: clamp(1.4rem, 2.8vw, 1.85rem) !important;
+    font-weight: 800 !important;
+    line-height: 1.25 !important;
+    margin: 0 auto 4px !important;
     text-align: center;
     color: #78350F;
     background: linear-gradient(135deg, #78350F 0%, #B45309 45%, #92400E 100%);
@@ -4494,9 +4495,9 @@ body[data-theme-mode="dark"] .family-lineage-highlight-title {
 }
 
 html[lang="en"] .family-lineage-highlight-title {
-    font-family: 'Marcellus', 'Playfair Display', 'Cormorant Garamond', Georgia, serif !important;
-    font-weight: 600 !important;
-    letter-spacing: 0.6px !important;
+    font-family: 'Playfair Display', 'Cormorant Garamond', Georgia, serif !important;
+    font-weight: 800 !important;
+    letter-spacing: 0.5px !important;
 }
 
 html[lang="te"] .family-lineage-highlight-title {
@@ -5201,15 +5202,32 @@ body[data-theme-mode="dark"] .card-venue {
     background: rgba(18, 14, 34, 0.86) !important;
 }
 
-.card-venue.venue-card-dimmed {
+.card-venue.venue-card-dimmed:not(.venue-card-minimized) {
     opacity: 0.16 !important;
     transform: translateY(22px) scale(0.96) !important;
     pointer-events: auto !important;
 }
 
-.card-venue.venue-card-dimmed:hover {
+.card-venue.venue-card-dimmed:not(.venue-card-minimized):hover {
     opacity: 0.90 !important;
     transform: translateY(0px) scale(1) !important;
+}
+
+.venue-main-title {
+    font-family: var(--font-royal-title);
+    font-size: clamp(1.4rem, 2.8vw, 1.85rem) !important;
+    font-weight: 800 !important;
+    line-height: 1.25 !important;
+    letter-spacing: 0.5px !important;
+    margin: 2px auto 4px !important;
+    text-align: center !important;
+}
+
+.venue-address-desc {
+    font-size: 0.92rem !important;
+    line-height: 1.45 !important;
+    margin: 4px auto 12px !important;
+    text-align: center !important;
 }
 
 /* Desktop layout: Card floats to the right side so Raaga building & lawn on left/center are fully visible */
@@ -5533,9 +5551,9 @@ body[data-theme-mode="dark"] .pellikuturu-event-highlights {
 
 .pelli-hl-text,
 .pellikuturu-hl-text {
-    font-size: 0.92rem;
-    font-weight: 700;
-    letter-spacing: 0.2px;
+    font-size: clamp(0.94rem, 1.9vw, 1.08rem) !important;
+    font-weight: 700 !important;
+    letter-spacing: 0.3px !important;
 }
 
 .pelli-date-text { color: #92400E; }
@@ -5594,8 +5612,10 @@ body[data-theme-mode="dark"] .pellikuturu-venue-text {
 .pelli-grand-title,
 .pellikuturu-grand-title {
     font-family: var(--font-royal-title);
-    font-size: clamp(1.6rem, 3.2vw, 2.1rem);
-    font-weight: 700;
+    font-size: clamp(1.4rem, 2.8vw, 1.85rem) !important;
+    font-weight: 800 !important;
+    line-height: 1.25 !important;
+    letter-spacing: 0.5px !important;
     margin: 0;
     background: linear-gradient(135deg, #B45309 0%, #D97706 40%, #F59E0B 75%, #78350F 100%);
     -webkit-background-clip: text;
@@ -5645,8 +5665,8 @@ body[data-theme-mode="dark"] .pellikuturu-grand-title {
 
 .pelli-sub-line,
 .pellikuturu-sub-line {
-    font-size: 0.88rem;
-    margin: 4px 0 6px;
+    font-size: 0.92rem !important;
+    margin: 0 auto 12px !important;
     color: var(--secondary-text-color);
 }
 
@@ -6804,7 +6824,11 @@ html[lang="hi"] .earphone-plug-sub {
    ========================================================================== */
 .pelli-simple-title {
     margin: 4px auto 4px !important;
-    font-size: clamp(1.6rem, 3.2vw, 2.2rem) !important;
+    font-family: var(--font-royal-title) !important;
+    font-size: clamp(1.4rem, 2.8vw, 1.85rem) !important;
+    font-weight: 800 !important;
+    line-height: 1.25 !important;
+    letter-spacing: 0.5px !important;
     text-align: center !important;
 }
 
@@ -6863,10 +6887,10 @@ html[lang="hi"] .earphone-plug-sub {
 }
 
 #scene-pelli .reception-hl-text {
-    font-size: clamp(0.85rem, 1.6vw, 0.95rem) !important;
-    font-weight: 600 !important;
+    font-size: clamp(0.82rem, 1.9vw, 1.08rem) !important;
+    font-weight: 700 !important;
     color: #FFFFFF !important;
-    letter-spacing: 0.2px !important;
+    letter-spacing: 0.3px !important;
     white-space: nowrap !important;
     text-align: left !important;
     display: inline-block !important;
@@ -7064,8 +7088,8 @@ body[data-theme-mode="dark"] .contacts-svg-icon {
 .reception-grand-title {
     font-family: var(--font-royal-title);
     font-size: clamp(1.4rem, 2.8vw, 1.85rem) !important;
-    font-weight: 700;
-    line-height: 1.25;
+    font-weight: 800 !important;
+    line-height: 1.25 !important;
     margin: 4px 0 0;
     background: linear-gradient(135deg, #FFFDF0 0%, #FDE047 35%, #F59E0B 75%, #D97706 100%);
     -webkit-background-clip: text;
@@ -7090,9 +7114,9 @@ body[data-theme-mode="dark"] .contacts-svg-icon {
 }
 
 .reception-sub-line {
-    font-size: 0.88rem;
+    font-size: 0.92rem !important;
     color: #E2E8F0;
-    margin: 4px auto 10px;
+    margin: 0 auto 12px !important;
 }
 
 .reception-event-highlights {
@@ -7136,10 +7160,10 @@ body[data-theme-mode="dark"] .contacts-svg-icon {
 }
 
 .reception-hl-text {
-    font-size: clamp(0.85rem, 1.6vw, 0.95rem);
-    font-weight: 600;
+    font-size: clamp(0.94rem, 1.9vw, 1.08rem) !important;
+    font-weight: 700 !important;
     color: #FFFFFF;
-    letter-spacing: 0.2px;
+    letter-spacing: 0.3px !important;
 }
 
 .reception-hl-separator {
@@ -7444,6 +7468,7 @@ html[lang="en"] .pelli-person-name,
 html[lang="en"] .pellikuturu-person-name,
 html[lang="en"] .varun-person-name,
 html[lang="en"] .alekhya-person-name,
+html[lang="en"] .muhurtham-spotlight-title,
 html[lang="en"] .pelli-grand-title,
 html[lang="en"] .pellikuturu-grand-title,
 html[lang="en"] .mehandi-grand-title,
@@ -7505,6 +7530,10 @@ html[lang="en"] .haldi-venue-text,
 html[lang="en"] .sangeet-venue-text,
 html[lang="en"] .reception-venue-text,
 html[lang="en"] .vratham-venue-text,
+html[lang="en"] .portal-crown-date,
+html[lang="en"] .mehandi-dress-text,
+html[lang="en"] .haldi-dress-text,
+html[lang="en"] .sangeet-dress-text,
 html[lang="en"] .vratham-view-bg-btn,
 html[lang="en"] .venue-view-bg-btn,
 html[lang="en"] .family-view-bg-btn,
@@ -7545,6 +7574,9 @@ html[lang="te"] .pelli-person-name,
 html[lang="te"] .pellikuturu-person-name,
 html[lang="te"] .varun-person-name,
 html[lang="te"] .alekhya-person-name,
+html[lang="te"] .hero-couple-overlap-name,
+html[lang="te"] .lineage-name,
+html[lang="te"] .muhurtham-spotlight-title,
 html[lang="te"] .pelli-grand-title,
 html[lang="te"] .pellikuturu-grand-title,
 html[lang="te"] .mehandi-grand-title,
@@ -7606,6 +7638,10 @@ html[lang="te"] .haldi-venue-text,
 html[lang="te"] .sangeet-venue-text,
 html[lang="te"] .reception-venue-text,
 html[lang="te"] .vratham-venue-text,
+html[lang="te"] .portal-crown-date,
+html[lang="te"] .mehandi-dress-text,
+html[lang="te"] .haldi-dress-text,
+html[lang="te"] .sangeet-dress-text,
 html[lang="te"] .vratham-view-bg-btn,
 html[lang="te"] .venue-view-bg-btn,
 html[lang="te"] .family-view-bg-btn,
@@ -7630,6 +7666,9 @@ html[lang="hi"] .pelli-person-name,
 html[lang="hi"] .pellikuturu-person-name,
 html[lang="hi"] .varun-person-name,
 html[lang="hi"] .alekhya-person-name,
+html[lang="hi"] .hero-couple-overlap-name,
+html[lang="hi"] .lineage-name,
+html[lang="hi"] .muhurtham-spotlight-title,
 html[lang="hi"] .pelli-grand-title,
 html[lang="hi"] .pellikuturu-grand-title,
 html[lang="hi"] .mehandi-grand-title,
@@ -7694,6 +7733,10 @@ html[lang="hi"] .haldi-venue-text,
 html[lang="hi"] .sangeet-venue-text,
 html[lang="hi"] .reception-venue-text,
 html[lang="hi"] .vratham-venue-text,
+html[lang="hi"] .portal-crown-date,
+html[lang="hi"] .mehandi-dress-text,
+html[lang="hi"] .haldi-dress-text,
+html[lang="hi"] .sangeet-dress-text,
 html[lang="hi"] .vratham-view-bg-btn,
 html[lang="hi"] .venue-view-bg-btn,
 html[lang="hi"] .family-view-bg-btn,
@@ -7726,10 +7769,11 @@ html[lang="hi"] a {
 
 #scene-muhurtham .luxury-title-lg,
 .muhurtham-spotlight-title {
-    font-size: clamp(1.8rem, 4.2vw, 2.4rem) !important;
+    font-family: var(--font-royal-title) !important;
+    font-size: clamp(1.4rem, 2.8vw, 1.85rem) !important;
     font-weight: 800 !important;
     letter-spacing: 0.5px !important;
-    line-height: 1.2 !important;
+    line-height: 1.25 !important;
     margin: 4px auto 8px !important;
     text-align: center !important;
 }
@@ -7928,12 +7972,12 @@ body[data-theme-mode="dark"] .arch-overlap-person-name.hero-couple-overlap-name 
     margin: 6px auto 10px !important;
 }
 
-/* Occasion Grand Titles (Pellikoduku & Pellikuturu) - BIGGER Font Because That Is the Occasion */
+/* Occasion Grand Titles (Pellikoduku & Pellikuturu) - Harmonized with Sangeet Gala */
 .varun-groom-grand-name {
-    font-size: clamp(2.45rem, 5.0vw, 3.35rem) !important;
+    font-size: clamp(1.4rem, 2.8vw, 1.85rem) !important;
     font-weight: 800 !important;
-    letter-spacing: 0.03em !important;
-    line-height: 1.15 !important;
+    letter-spacing: 0.5px !important;
+    line-height: 1.25 !important;
     background: linear-gradient(135deg, #78350F 0%, #B45309 35%, #D97706 70%, #92400E 100%) !important;
     -webkit-background-clip: text !important;
     -webkit-text-fill-color: transparent !important;
@@ -7949,10 +7993,10 @@ body[data-theme-mode="dark"] .varun-groom-grand-name {
 }
 
 .alekhya-bride-grand-name {
-    font-size: clamp(2.45rem, 5.0vw, 3.35rem) !important;
+    font-size: clamp(1.4rem, 2.8vw, 1.85rem) !important;
     font-weight: 800 !important;
-    letter-spacing: 0.03em !important;
-    line-height: 1.15 !important;
+    letter-spacing: 0.5px !important;
+    line-height: 1.25 !important;
     background: linear-gradient(135deg, #881337 0%, #BE123C 35%, #E11D48 70%, #9F1239 100%) !important;
     -webkit-background-clip: text !important;
     -webkit-text-fill-color: transparent !important;
@@ -8148,7 +8192,7 @@ body[data-theme-mode="dark"] .destiny-highlight {
     }
 
     #scene-hero .lineage-name {
-        font-family: 'Playfair Display', 'Cinzel', serif !important;
+        font-family: var(--font-royal-title) !important;
         font-size: clamp(0.92rem, 2.6vw, 1.02rem) !important;
         font-weight: 800 !important;
         color: #853A14 !important;
@@ -8334,7 +8378,7 @@ body[data-theme-mode="dark"] .destiny-highlight {
 
     .varun-groom-grand-name,
     .alekhya-bride-grand-name {
-        font-size: clamp(2.20rem, 5.8vw, 2.75rem) !important;
+        font-size: clamp(1.4rem, 2.8vw, 1.85rem) !important;
         margin: 0 auto 3px !important;
     }
 
@@ -8342,7 +8386,13 @@ body[data-theme-mode="dark"] .destiny-highlight {
     .haldi-sub-line,
     .sangeet-sub-line,
     .reception-sub-line,
+    .pelli-sub-line,
+    .pellikuturu-sub-line,
+    .vratham-sub-line,
+    .portal-crown-date,
+    .family-footer-desc,
     .portal-ceremony-sub {
+        font-size: clamp(0.82rem, 2.2vw, 0.90rem) !important;
         margin: 0 0 clamp(6px, 1vh, 10px) !important;
     }
 
@@ -8367,6 +8417,7 @@ body[data-theme-mode="dark"] .destiny-highlight {
     .haldi-hl-text,
     .reception-hl-text,
     .vratham-hl-text,
+    .dt-text,
     .pelli-date-text,
     .pellikuturu-date-text,
     .sangeet-date-text,
@@ -8380,8 +8431,11 @@ body[data-theme-mode="dark"] .destiny-highlight {
     .mehandi-venue-text,
     .haldi-venue-text,
     .reception-venue-text,
-    .vratham-venue-text {
-        font-size: clamp(0.72rem, 2.4vw, 0.84rem) !important;
+    .vratham-venue-text,
+    .mehandi-dress-text,
+    .haldi-dress-text,
+    .sangeet-dress-text {
+        font-size: clamp(0.82rem, 2.3vw, 0.94rem) !important;
         white-space: nowrap !important;
         letter-spacing: 0.1px !important;
     }
@@ -8439,6 +8493,37 @@ body[data-theme-mode="dark"] .destiny-highlight {
     .muhurtham-svg-icon {
         width: 14px !important;
         height: 14px !important;
+    }
+}
+
+@media (max-width: 360px) {
+    .pelli-hl-text,
+    .pellikuturu-hl-text,
+    .sangeet-hl-text,
+    .mehandi-hl-text,
+    .haldi-hl-text,
+    .reception-hl-text,
+    .vratham-hl-text,
+    .dt-text,
+    .pelli-date-text,
+    .pellikuturu-date-text,
+    .sangeet-date-text,
+    .mehandi-date-text,
+    .haldi-date-text,
+    .reception-date-text,
+    .vratham-date-text,
+    .pelli-venue-text,
+    .pellikuturu-venue-text,
+    .sangeet-venue-text,
+    .mehandi-venue-text,
+    .haldi-venue-text,
+    .reception-venue-text,
+    .vratham-venue-text,
+    .mehandi-dress-text,
+    .haldi-dress-text,
+    .sangeet-dress-text {
+        font-size: 0.78rem !important;
+        letter-spacing: 0px !important;
     }
 }
 
@@ -8546,22 +8631,87 @@ body[data-theme-mode="dark"] .destiny-highlight {
 }
 
 .card-venue.venue-card-minimized {
-    transform: translateY(calc(100% - 66px)) !important;
-    opacity: 0.96 !important;
-    max-height: 66px !important;
+    transform: translateY(calc(100% - 56px)) !important;
+    opacity: 0.98 !important;
+    min-height: 52px !important;
+    max-height: 56px !important;
+    padding: 8px 16px !important;
+    display: flex !important;
+    flex-direction: column !important;
+    align-items: center !important;
+    justify-content: center !important;
     overflow: hidden !important;
-    cursor: pointer;
+    cursor: pointer !important;
     box-shadow: 0 -8px 30px rgba(0, 0, 0, 0.6) !important;
     transition: all 0.5s cubic-bezier(0.22, 1, 0.36, 1) !important;
     border-color: rgba(245, 158, 11, 0.8) !important;
 }
 
+.card-venue.venue-card-minimized .luxury-category-tag,
 .card-venue.venue-card-minimized .venue-main-title,
 .card-venue.venue-card-minimized .map-placeholder-frame,
 .card-venue.venue-card-minimized .venue-map-buttons-grid,
 .card-venue.venue-card-minimized .venue-contacts-box,
 .card-venue.venue-card-minimized .venue-address-desc {
     display: none !important;
+}
+
+.card-venue.venue-card-minimized .venue-top-header {
+    display: flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+    width: 100% !important;
+    margin: 0 !important;
+    padding: 0 !important;
+    gap: 0 !important;
+}
+
+.card-venue.venue-card-minimized .venue-view-bg-btn {
+    display: inline-flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+    margin: 0 auto !important;
+    padding: 7px 22px !important;
+    font-size: clamp(0.82rem, 2.2vw, 0.90rem) !important;
+    font-weight: 700 !important;
+    white-space: nowrap !important;
+    box-shadow: 0 2px 10px rgba(180, 83, 9, 0.22) !important;
+    background: linear-gradient(135deg, rgba(254, 243, 199, 0.95) 0%, rgba(253, 230, 138, 0.95) 100%) !important;
+    border: 1px solid rgba(217, 119, 6, 0.6) !important;
+    color: #78350F !important;
+}
+
+body[data-theme-mode="dark"] .card-venue.venue-card-minimized .venue-view-bg-btn {
+    background: linear-gradient(135deg, rgba(254, 240, 138, 0.95) 0%, rgba(245, 158, 11, 0.90) 100%) !important;
+    color: #451A03 !important;
+    border-color: rgba(254, 240, 138, 0.9) !important;
+    box-shadow: 0 2px 12px rgba(245, 158, 11, 0.4) !important;
+}
+
+.card-venue.venue-card-minimized:hover {
+    border-color: #F59E0B !important;
+    box-shadow: 0 -8px 35px rgba(245, 158, 11, 0.4), 0 0 20px rgba(254, 240, 138, 0.3) !important;
+}
+
+.card-venue.venue-card-minimized .venue-view-bg-btn:hover {
+    background: #FEF08A !important;
+    border-color: #B45309 !important;
+    transform: scale(1.04) !important;
+    box-shadow: 0 4px 14px rgba(217, 119, 6, 0.3) !important;
+}
+
+@media (max-width: 860px) {
+    .card-venue.venue-card-minimized {
+        padding: 6px 14px !important;
+        min-height: 48px !important;
+        max-height: 52px !important;
+        transform: translateY(calc(100% - 52px)) !important;
+    }
+
+    .card-venue.venue-card-minimized .venue-view-bg-btn {
+        padding: 5px 18px !important;
+        font-size: 0.80rem !important;
+    }
 }
 
 .family-luxury-card.family-card-minimized {
