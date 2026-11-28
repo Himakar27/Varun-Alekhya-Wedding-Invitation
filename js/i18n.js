@@ -92,7 +92,7 @@ const translations = {
         // 1. Pellikoduku
         pelliGroomName: "వరుణ్",
         pelliKodukuCaption: "వరుడు",
-        pelliDate: "16 డిసెంబర్ · ఉదయం 9:00 AM",
+        pelliDate: "17 డిసెంబర్ · ఉదయం 11:00 AM",
         pelliTitleTe: "పెళ్ళికొడుకు",
         pelliTitleEn: "పెళ్ళికొడుకు వేడుక",
         pelliVenue: "మా నివాసంలో",
@@ -101,7 +101,7 @@ const translations = {
         pelliFocusTitle: "విశేషం",
         pelliKodukuFocusDesc: "✦ వేద ఆశీస్సులు&nbsp;✦",
         pelliAttireTitle: "వేదిక",
-        pelliAttireDesc: "మా నివాసంలో • 9:00 AM",
+        pelliAttireDesc: "మా నివాసంలో • 11:00 AM",
         pelliCalBtn: "📅 క్యాలెండర్‌కు జోడించండి",
 
         // 2. Pellikuturu
@@ -110,7 +110,7 @@ const translations = {
         pellikuturuDate: "17 డిసెంబర్ · ఉదయం 11:15 AM",
         pellikuturuTitleTe: "పెళ్ళికూతురు",
         pellikuturuTitleEn: "పెళ్ళికూతురు వేడుక",
-        pellikuturuVenue: "మా నివాసంలో",
+        pellikuturuVenue: "Raaga Convention",
         pellikuturuSub: "సర్వమంగళ మాంగల్యే శివే సర్వార్థ సాధికే<br>శరణ్యే త్ర్యంబకే గౌరి నారాయణి నమోస్తుతే",
         pellikuturuDesc: "వధువుకు మంగళ గౌరీ పూజ & దివ్య దీవెనలు",
         pellikuturuFocusTitle: "విశేషం",
@@ -353,7 +353,7 @@ const translations = {
         // 1. Pellikoduku
         pelliGroomName: "Varun",
         pelliKodukuCaption: "Groom",
-        pelliDate: "16th December · Morning 9:00 AM",
+        pelliDate: "17th December · Morning 11:00 AM",
         pelliTitleTe: "Pellikoduku",
         pelliTitleEn: "Pellikoduku Ceremony",
         pelliVenue: "At our residency",
@@ -362,7 +362,7 @@ const translations = {
         pelliFocusTitle: "Highlights",
         pelliKodukuFocusDesc: "✦ Vedic Blessings&nbsp;✦",
         pelliAttireTitle: "Venue",
-        pelliAttireDesc: "Our residency • 9:00 AM",
+        pelliAttireDesc: "Our residency • 11:00 AM",
         pelliCalBtn: "📅 Add to Calendar",
 
         // 2. Pellikuturu
@@ -371,13 +371,13 @@ const translations = {
         pellikuturuDate: "17th December · Morning 11:15 AM",
         pellikuturuTitleTe: "Pellikuturu",
         pellikuturuTitleEn: "Pellikuturu Ceremony",
-        pellikuturuVenue: "At our residency",
+        pellikuturuVenue: "Raaga Convention",
         pellikuturuSub: "Sarva Mangala Mangalye Shive Sarvartha Sadhike<br>Sharanye Tryambake Gauri Narayani Namostute",
         pellikuturuDesc: "Adorning the bride with love, turmeric & Gauri Pooja",
         pellikuturuFocusTitle: "Highlights",
         pellikuturuFocusDesc: "✦ Sacred Gowri Pooja & Blessings&nbsp;✦",
         pellikuturuAttireTitle: "Venue",
-        pellikuturuAttireDesc: "Our residency • 11:15 AM",
+        pellikuturuAttireDesc: "Raaga Convention • 11:15 AM",
         pellikuturuCalBtn: "📅 Add to Calendar",
 
         // 3. Mehandi
@@ -614,7 +614,7 @@ const translations = {
         // 1. Pellikoduku
         pelliGroomName: "वरुण",
         pelliKodukuCaption: "वर",
-        pelliDate: "16 दिसंबर · प्रातः 9:00 AM",
+        pelliDate: "17 दिसंबर · पूर्वाह्न 11:00 AM",
         pelliTitleTe: "पेल्लिकोडुकु",
         pelliTitleEn: "पेल्लिकोडुकु संस्कार",
         pelliVenue: "हमारे निवास पर",
@@ -623,7 +623,7 @@ const translations = {
         pelliFocusTitle: "विशेष",
         pelliKodukuFocusDesc: "✦ वैदिक आशीष&nbsp;✦",
         pelliAttireTitle: "स्थान",
-        pelliAttireDesc: "हमारे निवास पर • 9:00 AM",
+        pelliAttireDesc: "हमारे निवास पर • 11:00 AM",
         pelliCalBtn: "📅 कैलेंडर में जोड़ें",
 
         // 2. Pellikuturu
@@ -632,13 +632,13 @@ const translations = {
         pellikuturuDate: "17 दिसंबर · पूर्वाह्न 11:15 AM",
         pellikuturuTitleTe: "पेल्लिकूतुरु",
         pellikuturuTitleEn: "पेल्लिकूतुरु संस्कार",
-        pellikuturuVenue: "हमारे निवास पर",
+        pellikuturuVenue: "Raaga Convention",
         pellikuturuSub: "सर्वमंगल मांगल्ये शिवे सर्वार्थ साधिके<br>शरण्ये त्र्यम्बके गौरि नारायणि नमोऽस्तु ते",
         pellikuturuDesc: "वधू का मंगल शृंगार एवं श्री गौरी पूजन",
         pellikuturuFocusTitle: "विशेष",
         pellikuturuFocusDesc: "✦ पावन गौरी पूजन एवं मंगल आशीष&nbsp;✦",
         pellikuturuAttireTitle: "स्थान",
-        pellikuturuAttireDesc: "हमारे निवास पर • 11:15 AM",
+        pellikuturuAttireDesc: "Raaga Convention • 11:15 AM",
         pellikuturuCalBtn: "📅 कैलेंडर में जोड़ें",
 
         // 3. Mehandi
