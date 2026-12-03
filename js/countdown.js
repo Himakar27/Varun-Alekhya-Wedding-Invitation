@@ -81,7 +81,7 @@ class MuhurthamCountdown {
             "Satyanarayana Swamy Varatham: 20th December at 10:00 AM\n\n" +
             "Join us to shower your sacred blessings (Akshantalu)!"
         );
-        const location = encodeURIComponent("Raaga Convention (Main Venue) & Home Residence");
+        const location = encodeURIComponent("Raaga Convention (Main Venue) & Groom's Residency");
 
         // Format for Google Calendar: YYYYMMDDTHHmmssZ
         // 20th Dec 3:53 AM IST = 19th Dec 22:23:00 UTC
