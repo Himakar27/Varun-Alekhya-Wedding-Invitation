@@ -23,8 +23,6 @@ class RoyalWeddingSoundEngine {
         this.isFading = false;
         this.lastSparkleTime = 0;
         this.fadeTimer = null;
-        this.chakraAudio = null;
-        this.isChakraPlaying = false;
         this._unmuteArmed = false;
 
         // Curated Soundscapes
@@ -107,8 +105,6 @@ class RoyalWeddingSoundEngine {
             });
         }
 
-        this.initChakraAudio();
-
         // Web Audio Context for Falling Stars & Bell FX
         if (!this.ctx) {
             try {
@@ -123,119 +119,9 @@ class RoyalWeddingSoundEngine {
         }
     }
 
-    initChakraAudio() {
-        if (!this.chakraAudio) {
-            this.chakraAudio = document.getElementById('chakra-landing-audio');
-            if (!this.chakraAudio) {
-                this.chakraAudio = new Audio('assets/audio/gayatri_mantra_chakra.mp3');
-                this.chakraAudio.id = 'chakra-landing-audio';
-                this.chakraAudio.loop = false;
-                this.chakraAudio.preload = 'auto';
-                document.body.appendChild(this.chakraAudio);
-            }
-            if (!this.chakraAudio.src || !this.chakraAudio.src.includes('gayatri_mantra_chakra')) {
-                this.chakraAudio.src = 'assets/audio/gayatri_mantra_chakra.mp3';
-            }
-            this.chakraAudio.volume = this.isMuted ? 0 : this.volume;
-            this.chakraAudio.loop = false;
-
-            this.chakraAudio.addEventListener('play', () => {
-                this.isChakraPlaying = true;
-                this.updateUI();
-            });
-            this.chakraAudio.addEventListener('pause', () => {
-                this.isChakraPlaying = false;
-                this.updateUI();
-            });
-        }
-    }
-
-    playChakraAudio() {
-        this.initChakraAudio();
-        if (!this.chakraAudio) return;
-        // Ensure wedding theme is paused while chakra audio plays
-        if (this.audioEl && !this.audioEl.paused) {
-            this.audioEl.pause();
-            this.isPlaying = false;
-        }
-
-        // Try unmuted playback first
-        this.chakraAudio.loop = false;
-        this.chakraAudio.muted = this.isMuted;
-        this.chakraAudio.volume = this.isMuted ? 0 : this.volume;
-
-        const p = this.chakraAudio.play();
-        if (p !== undefined) {
-            p.then(() => {
-                this.isChakraPlaying = true;
-                this.hideAutoplayPrompt();
-                this.updateUI();
-            }).catch(err => {
-                console.log('Chakra audio playback awaiting user Continue click:', err);
-                this.isChakraPlaying = false;
-            });
-        }
-    }
-
-    showAutoplayPrompt() {
-        const prompt = document.getElementById('chakra-audio-prompt');
-        if (prompt) {
-            prompt.classList.add('prompt-visible');
-        }
-    }
-
-    hideAutoplayPrompt() {
-        const prompt = document.getElementById('chakra-audio-prompt');
-        if (prompt) {
-            prompt.classList.remove('prompt-visible');
-        }
-    }
-
-    armAutoplayUnmute() {
-        // Disarmed: audio is strictly initiated upon user clicking Continue button
-        return;
-    }
-
-    pauseChakraAudio(fadeMs = 800) {
-        this.hideAutoplayPrompt();
-        if (!this.chakraAudio) return;
-        if (fadeMs <= 0 || this.chakraAudio.paused) {
-            this.chakraAudio.pause();
-            this.chakraAudio.currentTime = 0;
-            this.isChakraPlaying = false;
-            this.updateUI();
-            return;
-        }
-
-        const startVol = this.chakraAudio.volume;
-        const stepTime = 40;
-        const steps = Math.max(4, Math.floor(fadeMs / stepTime));
-        let step = 0;
-        const timer = setInterval(() => {
-            step++;
-            const fraction = Math.max(0, 1 - (step / steps));
-            if (this.chakraAudio) {
-                this.chakraAudio.volume = startVol * fraction;
-            }
-            if (step >= steps) {
-                clearInterval(timer);
-                if (this.chakraAudio) {
-                    this.chakraAudio.pause();
-                    this.chakraAudio.volume = this.isMuted ? 0 : this.volume;
-                }
-                this.isChakraPlaying = false;
-            }
-        }, stepTime);
-    }
-
     startMusic(startOffset = null) {
         this.init();
         if (!this.audioEl) return;
-        // Ensure chakra audio is stopped when wedding theme plays
-        if (this.chakraAudio && !this.chakraAudio.paused) {
-            this.chakraAudio.pause();
-            this.isChakraPlaying = false;
-        }
 
         // Trim first 23 seconds and start from 24th second
         const seekTime = (typeof startOffset === 'number') ? startOffset : 24;
@@ -306,18 +192,6 @@ class RoyalWeddingSoundEngine {
 
     togglePlayPause() {
         this.init();
-        const landingPortal = document.getElementById('devotional-landing-portal');
-        const onLanding = landingPortal && !landingPortal.classList.contains('portal-dismissed');
-        
-        if (onLanding) {
-            if (this.isChakraPlaying) {
-                this.pauseChakraAudio(0);
-            } else {
-                this.playChakraAudio();
-            }
-            this.updateUI();
-            return this.isChakraPlaying;
-        }
 
         if (this.isPlaying) {
             this.stopMusic();
@@ -333,18 +207,12 @@ class RoyalWeddingSoundEngine {
         if (this.audioEl && !this.isFading) {
             this.audioEl.volume = this.isMuted ? 0 : this.volume;
         }
-        if (this.chakraAudio) {
-            this.chakraAudio.volume = this.isMuted ? 0 : this.volume;
-        }
     }
 
     toggleMute() {
         this.isMuted = !this.isMuted;
         if (this.audioEl) {
             this.audioEl.volume = this.isMuted ? 0 : this.volume;
-        }
-        if (this.chakraAudio) {
-            this.chakraAudio.volume = this.isMuted ? 0 : this.volume;
         }
         this.updateUI();
         return this.isMuted;
@@ -602,7 +470,7 @@ class RoyalWeddingSoundEngine {
         // Top HUD Sound Pill
         const soundPill = document.getElementById('hud-sound-toggle');
         if (soundPill) {
-            const isActive = (this.isPlaying || this.isChakraPlaying) && !this.isMuted;
+            const isActive = this.isPlaying && !this.isMuted;
             soundPill.classList.toggle('sound-active', isActive);
             const glyph = soundPill.querySelector('.sound-icon-glyph');
             if (glyph) {
