@@ -44,7 +44,8 @@ class MuhurthamCountdown {
             if (this.minutesEl) this.minutesEl.textContent = '00';
             if (this.secondsEl) this.secondsEl.textContent = '00';
             if (this.statusBadgeEl) {
-                this.statusBadgeEl.innerHTML = '✨ శుభ ముహూర్తం నెరవేరినది • Blessed Forever ✨';
+                const reachedText = (window.weddingI18n && window.weddingI18n.get('muhurthamReached')) || '✨ Subha Muhurtham • Blessed Forever ✨';
+                this.statusBadgeEl.innerHTML = reachedText;
             }
             return;
         }
