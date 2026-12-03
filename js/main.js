@@ -25,6 +25,7 @@ document.addEventListener('DOMContentLoaded', () => {
 
     // 4. Initialize Live Subha Muhurtham Countdown
     const countdown = new MuhurthamCountdown();
+    window.muhurthamCountdown = countdown;
 
     // 5. Sound & Music Engine
     const sound = window.modernSoundEngine;
@@ -593,7 +594,10 @@ document.addEventListener('DOMContentLoaded', () => {
 
             if (this.playIcon) this.playIcon.textContent = '▶';
             if (this.playText) this.playText.textContent = '';
-            if (this.autoplayBtn) this.autoplayBtn.setAttribute('title', 'Resume Auto-Slide');
+            if (this.autoplayBtn) {
+                const resumeTitle = (window.weddingI18n && window.weddingI18n.get('autoplayResumeTitle')) || 'Resume Auto-Slide';
+                this.autoplayBtn.setAttribute('title', resumeTitle);
+            }
         }
 
         resumeTimer(force = false) {
@@ -609,7 +613,10 @@ document.addEventListener('DOMContentLoaded', () => {
 
             if (this.playIcon) this.playIcon.textContent = '⏸';
             if (this.playText) this.playText.textContent = '';
-            if (this.autoplayBtn) this.autoplayBtn.setAttribute('title', 'Pause Auto-Slide');
+            if (this.autoplayBtn) {
+                const pauseTitle = (window.weddingI18n && window.weddingI18n.get('autoplayPauseTitle')) || 'Pause Auto-Slide';
+                this.autoplayBtn.setAttribute('title', pauseTitle);
+            }
         }
 
         togglePlayPause() {
@@ -626,6 +633,9 @@ document.addEventListener('DOMContentLoaded', () => {
     // Initialize Single Screen Application
     const singleScreenApp = new SingleScreenApp(atmosphere, sound, particles);
     window.singleScreenApp = singleScreenApp;
+    if (window.weddingI18n) {
+        window.weddingI18n.applyLanguage(window.weddingI18n.currentLang);
+    }
 
     // ==========================================================================
     // 8. INITIAL WELCOME & AUDIO ENABLE OVERLAY CONTROLLER
