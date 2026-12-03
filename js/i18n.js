@@ -15,7 +15,7 @@ const translations = {
         doorSub: "॥ శుభ వివాహం ॥",
         doorTheWeddingOf: "THE WEDDING OF",
         doorCoupleNames: "Varun &amp; Alekhya",
-        doorTeluguNames: "వరుణ్ &amp; ఆలేఖ్య",
+        doorTeluguNames: "వరుణ్ &amp; అలేఖ్య",
 
         // Initial Welcome & Audio Overlay
         welcomeWaitingTitle: "<span class=\"cinema-family-line\">పెద్దిరెడ్డి &amp; అల్లాడ</span><span class=\"cinema-main-line\">వివాహ ఆహ్వానం మీకోసం వేచి ఉంది</span>",
@@ -27,17 +27,17 @@ const translations = {
         familyVedicBadge: "✨ యావత్ చంద్ర దివాకరౌ • ETERNAL BLESSINGS ✨",
 
         // Top HUD Climates
-        hudSunrise: "🌅 శీతాకాల సూర్యోదయం • Winter Sunrise (7:00 AM)",
-        hudMorningSun: "☀️ శీతాకాల ఉదయం • Morning Sun",
-        hudAfternoonSun: "🌤️ మధ్యాహ్న సూర్యుడు • Afternoon Sun",
-        hudSunset: "🌇 సంధ్యా వేళ • Sunset (5:00 PM)",
-        hudDarkNight: "🌙 నిశీధ రాత్రి, చంద్రుడు & నక్షత్రాలు • Starlit Midnight",
-        hudEarlyDawn: "🌌 సుముహూర్తం • Sacred Dawn (3:53 AM)",
-        hudHaldi: "🌻 పసుపు వెలుగులు & పసుపు జల్లులు • Auspicious Haldi",
-        hudMehandi: "🍃 గోరింటాకు సంధ్య & దీపాల వెలుగులు • Mehandi",
-        hudSangeet: "🎵 సంగీత సంధ్య & నృత్య తరంగాలు • Sangeet Gala Night",
-        hudVratham: "🥥 సత్యనారాయణ స్వామి దివ్య వ్రతం • Divine Puja",
-        hudVenue: "🏛️ కళ్యాణ వేదిక & గృహం • Wedding Venues",
+        hudSunrise: "🌅 శీతాకాల సూర్యోదయం (7:00 AM)",
+        hudMorningSun: "☀️ శీతాకాల ఉదయం",
+        hudAfternoonSun: "🌤️ మధ్యాహ్న సూర్యకాంతి • 11:15 AM",
+        hudSunset: "🌇 సంధ్యా వేళ • 5:00 PM",
+        hudDarkNight: "🌙 నిశీధ రాత్రి, చంద్రుడు & నక్షత్రాలు",
+        hudEarlyDawn: "🌌 సుముహూర్తం • 3:53 AM",
+        hudHaldi: "🌻 పసుపు వెలుగులు & పసుపు జల్లులు",
+        hudMehandi: "🍃 గోరింటాకు సంధ్య & దీపాల వెలుగులు",
+        hudSangeet: "🎵 సంగీత సంధ్య & నృత్య తరంగాలు",
+        hudVratham: "🥥 సత్యనారాయణ స్వామి దివ్య వ్రతం",
+        hudVenue: "🏛️ కళ్యాణ వేదిక & గృహం",
         skyViewBtn: "ఆకాశ దర్శనం",
 
         // Invocation & Modern Lovable Devotional Quote
@@ -48,17 +48,17 @@ const translations = {
         archCaption: "రెండు మనసులు • ఒక్కటే ప్రాణం",
 
         // Couple
-        heroCoupleNames: "వరుణ్ &amp; ఆలేఖ్య",
+        heroCoupleNames: "వరుణ్ &amp; అలేఖ్య",
         heroCoupleCalligraphy: "Varun &amp; Alekhya",
         coupleSub: "మీ ఆశీస్సులు కోరుతూ...",
         groomCeremonialName: "వరుణ్",
         groomRole: "వరుడు",
         groomName: "వరుణ్",
-        groomParents: "(శ్రీమతి అరుణ & కీ॥శే॥ పి.వి.ఎ.ఆర్.సి. మూర్తి గార్ల జ్యేష్ఠ కుమారుడు)",
+        groomParents: "(శ్రీమతి పెద్దిరెడ్డి అరుణ & కీ॥శే॥ పి.వి.ఎ.ఆర్.సి. మూర్తి గార్ల జ్యేష్ఠ కుమారుడు)",
         knotText: "పరిణయం",
-        brideCeremonialName: "ఆలేఖ్య",
+        brideCeremonialName: "అలేఖ్య",
         brideRole: "వధువు",
-        brideName: "ఆలేఖ్య",
+        brideName: "అలేఖ్య",
         brideParents: "(శ్రీ అల్లాడ సుదర్శన్ & శ్రీమతి రత్న కుమారి గార్ల కుమార్తె)",
         coupleDesc: "మా వివాహ వేడుకకు మిమ్మల్ని, మీ కుటుంబాన్ని మనసారా ఆహ్వానిస్తున్నాము.",
 
@@ -69,7 +69,7 @@ const translations = {
         muhurthamDateOnly: "20 డిసెంబర్, ఆదివారం",
         muhurthamTimeOnly: "వేకువజామున 3:53 AM",
         muhurthamDate: "20 డిసెంబర్ (ఆదివారం) — వేకువజామున 3:53 AM",
-        muhurthamLagnam: "ధనుర్లగ్న పుష్కరాంశ సుముహూర్తమున (Raaga Convention)",
+        muhurthamLagnam: "ధనుర్లగ్న పుష్కరాంశ సుముహూర్తమున (రాగా కన్వెన్షన్)",
         daysLabel: "రోజులు",
         hoursLabel: "గంటలు",
         minsLabel: "నిమిషాలు",
@@ -98,18 +98,18 @@ const translations = {
         pelliCalBtn: "📅 క్యాలెండర్‌కు జోడించండి",
 
         // 2. Pellikuturu
-        pellikuturuBrideName: "ఆలేఖ్య",
+        pellikuturuBrideName: "అలేఖ్య",
         pellikuturuCaption: "వధువు",
         pellikuturuDate: "17 డిసెంబర్ · ఉదయం 11:15 AM",
         pellikuturuTitleTe: "పెళ్ళికూతురు",
         pellikuturuTitleEn: "పెళ్ళికూతురు వేడుక",
-        pellikuturuVenue: "Raaga Convention",
+        pellikuturuVenue: "రాగా కన్వెన్షన్",
         pellikuturuSub: "సర్వమంగళ మాంగల్యే శివే సర్వార్థ సాధికే<br>శరణ్యే త్ర్యంబకే గౌరి నారాయణి నమోస్తుతే",
         pellikuturuDesc: "వధువుకు మంగళ గౌరీ పూజ & దివ్య దీవెనలు",
         pellikuturuFocusTitle: "విశేషం",
         pellikuturuFocusDesc: "✦ పవిత్ర గౌరీ పూజ & దీవెనలు&nbsp;✦",
         pellikuturuAttireTitle: "వేదిక",
-        pellikuturuAttireDesc: "Raaga Convention • 11:15 AM",
+        pellikuturuAttireDesc: "రాగా కన్వెన్షన్ • 11:15 AM",
         pellikuturuCalBtn: "📅 క్యాలెండర్‌కు జోడించండి",
 
         // 3. Mehandi
@@ -117,14 +117,14 @@ const translations = {
         mehandiDate: "17 డిసెంబర్ · సాయంత్రం 5:00 PM",
         mehandiTitleTe: "గోరింటాకు సంబరం",
         mehandiTitleEn: "",
-        mehandiVenue: "Raaga Convention",
-        mehandiDressCode: "Dress Code: Green",
+        mehandiVenue: "రాగా కన్వెన్షన్",
+        mehandiDressCode: "డ్రెస్ కోడ్: ఆకుపచ్చ",
         mehandiSub: "గోరింటాకు డిజైన్లు & సంగీత వేడుక",
         mehandiDesc: "గోరింటాకు అందాలు, సంగీతం & సరదాలు",
         mehandiFocusTitle: "విశేషం",
         mehandiFocusDesc: "గోరింటాకు కళ & సంగీతం",
         mehandiAttireTitle: "డ్రెస్ కోడ్",
-        mehandiAttireDesc: "Green (ఆకుపచ్చ వస్త్రాలు)",
+        mehandiAttireDesc: "ఆకుపచ్చ వస్త్రాలు (Green)",
         mehandiCalBtn: "📅 క్యాలెండర్‌కు జోడించండి",
 
         // 4. Haldi
@@ -132,23 +132,23 @@ const translations = {
         haldiDate: "18 డిసెంబర్ · ఉదయం 9:30 AM",
         haldiTitleTe: "పసుపు ఉత్సవం",
         haldiTitleEn: "",
-        haldiVenue: "Raaga Convention",
-        haldiDressCode: "Dress Code: Yellow",
+        haldiVenue: "రాగా కన్వెన్షన్",
+        haldiDressCode: "డ్రెస్ కోడ్: పసుపు",
         haldiSub: "పసుపు వెలుగులు & ఆనందోత్సాహాలు",
         haldiDesc: "పసుపు వెలుగులు, పూల జల్లులు & చిరునవ్వులు",
         haldiFocusTitle: "విశేషం",
         haldiFocusDesc: "పసుపు పూత & పూల సంబరం",
         haldiAttireTitle: "డ్రెస్ కోడ్",
-        haldiAttireDesc: "Yellow (పసుపు రంగు దుస్తులు)",
+        haldiAttireDesc: "పసుపు రంగు దుస్తులు (Yellow)",
         haldiCalBtn: "📅 క్యాలెండర్‌కు జోడించండి",
 
         // 5. Sangeet
         sangeetCaption: "సంగీత తరంగాలు • మధుర బంధం",
         sangeetDate: "18 డిసెంబర్ · సాయంత్రం 7:00 PM",
         sangeetTitleTe: "సంగీత సంధ్య",
-        sangeetTitleEn: "Sangeet Gala Night",
-        sangeetVenue: "Raaga Convention",
-        sangeetDressCode: "Dress Code: Shimmer & Glam",
+        sangeetTitleEn: "సంగీత మహోత్సవ రాత్రి",
+        sangeetVenue: "రాగా కన్వెన్షన్",
+        sangeetDressCode: "డ్రెస్ కోడ్: షిమ్మర్ & గ్లామ్",
         sangeetSub: "నృత్యాలు, సంగీతం & విందు",
         sangeetDesc: "నృత్యాలు, సంగీతం & ఉల్లాసభరితమైన వేడుక",
         sangeetFocusTitle: "విశేషం",
@@ -176,14 +176,14 @@ const translations = {
         recDate: "19 డిసెంబర్ · సాయంత్రం 7:00 PM",
         recTitleTe: "ఆదర సత్కారం",
         recTitleEn: "Grand Wedding Reception",
-        recVenue: "Raaga Convention",
+        recVenue: "రాగా కన్వెన్షన్",
         recSub: "దంపతులకు ఘన స్వాగతం & విందు",
         recDesc: "నూతన దంపతులకు ఆదర స్వాగతం & రుచికరమైన విందు",
         recFocusTitle: "విశేషం",
         recFeatureWelcome: "ఘన స్వాగతం & ఆశీస్సులు",
         recFocusDesc: "శుభాకాంక్షలు & మహారాజ విందు",
         recAttireTitle: "వేదిక",
-        recAttireDesc: "Raaga Convention",
+        recAttireDesc: "రాగా కన్వెన్షన్",
         recCalBtn: "📅 క్యాలెండర్‌కు జోడించండి",
 
         // 8. Pelli
@@ -195,7 +195,7 @@ const translations = {
         pelliTimeLabel: "సుముహూర్తం",
         pelliTimeVal: "వేకువజామున 3:53 AM",
         pelliVenueLabel: "కళ్యాణ వేదిక",
-        pelliVenueVal: "Raaga Convention",
+        pelliVenueVal: "రాగా కన్వెన్షన్",
         pelliFocusDesc: "✦ సుముహూర్తం • కళ్యాణ మహోత్సవం&nbsp;✦",
         pelliCaption: "ముహూర్తం • 3:53 AM",
 
@@ -203,7 +203,7 @@ const translations = {
         vrathamSacredBadge: "✨ దివ్య పూజా మహోత్సవం ✨",
         varDate: "20 డిసెంబర్ · ఉదయం 10:00 AM",
         varTitleTe: "సత్యనారాయణ స్వామి వ్రతం",
-        varTitleEn: "Sri Satyanarayana Swamy Varatham",
+        varTitleEn: "శ్రీ సత్యనారాయణ స్వామి పూజ",
         varVenue: "వరుని నివాసంలో",
         varSub: "",
         varDesc: "దాంపత్య ఆయురారోగ్యాలకై శ్రీ సత్యనారాయణ స్వామి పూజ",
@@ -223,15 +223,15 @@ const translations = {
 
         // Venue Section
         venueSub: "కళ్యాణ వేదికలు",
-        venueTitle: "Raaga Convention & నివాస గృహం",
-        venueAddress: "<span class=\"venue-address-line\"><span class=\"venue-inline-icon\" aria-hidden=\"true\"><svg viewBox=\"0 0 24 24\" width=\"13\" height=\"13\" fill=\"none\" class=\"venue-custom-svg\"><path d=\"M12 2 L12 4.5\" stroke=\"currentColor\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><path d=\"M4 8.5 L12 4.5 L20 8.5\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><line x1=\"3\" y1=\"9.5\" x2=\"21\" y2=\"9.5\" stroke=\"currentColor\" stroke-width=\"1.5\"/><line x1=\"6\" y1=\"9.5\" x2=\"6\" y2=\"17.5\" stroke=\"currentColor\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"10\" y1=\"9.5\" x2=\"10\" y2=\"17.5\" stroke=\"currentColor\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"14\" y1=\"9.5\" x2=\"14\" y2=\"17.5\" stroke=\"currentColor\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"18\" y1=\"9.5\" x2=\"18\" y2=\"17.5\" stroke=\"currentColor\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"4.5\" y1=\"17.5\" x2=\"19.5\" y2=\"17.5\" stroke=\"currentColor\" stroke-width=\"1.5\"/><line x1=\"2.5\" y1=\"20\" x2=\"21.5\" y2=\"20\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\"/></svg></span> ప్రధాన వేదిక: Raaga Convention, <span class=\"no-wrap-text\">Main Highway Junction</span></span><br><span class=\"venue-address-line\"><span class=\"venue-inline-icon venue-home-icon\" aria-hidden=\"true\"><svg viewBox=\"0 0 24 24\" width=\"13\" height=\"13\" fill=\"none\" class=\"venue-custom-svg\"><path d=\"M3 10.5 L12 3 L21 10.5\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M5 9.5 V19 C5 19.8 5.7 20.5 6.5 20.5 H17.5 C18.3 20.5 19 19.8 19 19 V9.5\" stroke=\"currentColor\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><path d=\"M9.5 20.5 V13.5 C9.5 12.7 10.2 12 11 12 H13 C13.8 12 14.5 12.7 14.5 13.5 V20.5\" stroke=\"currentColor\" stroke-width=\"1.6\"/></svg></span> నివాసం: వరుని నివాసంలో, Private Family Suite</span>",
+        venueTitle: "రాగా కన్వెన్షన్ & నివాస గృహం",
+        venueAddress: "<span class=\"venue-address-line\"><span class=\"venue-inline-icon\" aria-hidden=\"true\"><svg viewBox=\"0 0 24 24\" width=\"13\" height=\"13\" fill=\"none\" class=\"venue-custom-svg\"><path d=\"M12 2 L12 4.5\" stroke=\"currentColor\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><path d=\"M4 8.5 L12 4.5 L20 8.5\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><line x1=\"3\" y1=\"9.5\" x2=\"21\" y2=\"9.5\" stroke=\"currentColor\" stroke-width=\"1.5\"/><line x1=\"6\" y1=\"9.5\" x2=\"6\" y2=\"17.5\" stroke=\"currentColor\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"10\" y1=\"9.5\" x2=\"10\" y2=\"17.5\" stroke=\"currentColor\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"14\" y1=\"9.5\" x2=\"14\" y2=\"17.5\" stroke=\"currentColor\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"18\" y1=\"9.5\" x2=\"18\" y2=\"17.5\" stroke=\"currentColor\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"4.5\" y1=\"17.5\" x2=\"19.5\" y2=\"17.5\" stroke=\"currentColor\" stroke-width=\"1.5\"/><line x1=\"2.5\" y1=\"20\" x2=\"21.5\" y2=\"20\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\"/></svg></span> ప్రధాన వేదిక: రాగా కన్వెన్షన్, <span class=\"no-wrap-text\">మెయిన్ హైవే జంక్షన్</span></span><br><span class=\"venue-address-line\"><span class=\"venue-inline-icon venue-home-icon\" aria-hidden=\"true\"><svg viewBox=\"0 0 24 24\" width=\"13\" height=\"13\" fill=\"none\" class=\"venue-custom-svg\"><path d=\"M3 10.5 L12 3 L21 10.5\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M5 9.5 V19 C5 19.8 5.7 20.5 6.5 20.5 H17.5 C18.3 20.5 19 19.8 19 19 V9.5\" stroke=\"currentColor\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><path d=\"M9.5 20.5 V13.5 C9.5 12.7 10.2 12 11 12 H13 C13.8 12 14.5 12.7 14.5 13.5 V20.5\" stroke=\"currentColor\" stroke-width=\"1.6\"/></svg></span> నివాసం: వరుని నివాసంలో, కుటుంబ విడిది</span>",
         venueViewBtn: "భవన దర్శనం",
-        btnOpenMaps: "గూగుల్ మ్యాప్స్‌లో చూడండి (Raaga Convention)",
+        btnOpenMaps: "గూగుల్ మ్యాప్స్‌లో చూడండి (రాగా కన్వెన్షన్)",
         btnOpenMapsRaaga: "రాగా కన్వెన్షన్ గూగుల్ మ్యాప్స్",
         btnOpenMapsHome: "వరుని నివాస గృహం గూగుల్ మ్యాప్స్",
-        venueContactsTitle: "సంప్రదించవలసిన ఫోన్ నంబర్లు • Contact Details",
-        contactBrideBadge: "వధువు కుటుంబం • Bride Side",
-        contactGroomBadge: "వరుడి కుటుంబం • Groom Side",
+        venueContactsTitle: "సంప్రదించవలసిన ఫోన్ నంబర్లు",
+        contactBrideBadge: "వధువు కుటుంబం",
+        contactGroomBadge: "వరుడి కుటుంబం",
         familyViewBtn: "కుటుంబ దర్శనం",
         btnCopyAddress: "📋 చిరునామా కాపీ చేయండి",
 
@@ -249,10 +249,15 @@ const translations = {
         familyLineage: "పెద్దిరెడ్డి & అల్లాడ కుటుంబాల<br>ఆత్మీయ ఆహ్వానం",
         familyShloka: "సర్వే జనాః సుఖినో భవంతు • కల్యాణమస్తు",
         familyEnding: "మరియు బంధుమిత్రులు.",
-        btnShowerBlessings: "🌸 ఆశీస్సులు అందజేయండి • Shower Blessings 🌸",
+        btnShowerBlessings: "🌸 ఆశీస్సులు అందజేయండి 🌸",
         toastBlessingThanks: "✨ మీ ఆశీస్సులు నూతన దంపతులకు చిరకాల రక్ష! ధన్యవాదాలు! ✨",
         autoplayToggleTitle: "ఆటో-స్లైడ్ ప్రారంభించు / నిలిపివేయి",
+        autoplayResumeTitle: "ఆటో-స్లైడ్ ప్రారంభించు",
+        autoplayPauseTitle: "ఆటో-స్లైడ్ నిలిపివేయి",
         soundToggleTitle: "వివాహ సంగీతం ప్లే / పాజ్",
+        soundPlayingTitle: "సంగీతం: ప్లే అవుతోంది (ఆపడానికి క్లిక్ చేయండి)",
+        soundPausedTitle: "సంగీతం: ఆగింది (ప్లే చేయడానికి క్లిక్ చేయండి)",
+        muhurthamReached: "✨ శుభ ముహూర్తం నెరవేరినది ✨",
         navPrevTitle: "మునుపటి దృశ్యం (ఎడమ బాణం)",
         navNextTitle: "తదుపరి దృశ్యం (కుడి బాణం)",
         vrathamViewTitle: "మండపం నేపథ్య దర్శనం",
@@ -309,7 +314,7 @@ const translations = {
         groomCeremonialName: "Varun",
         groomRole: "GROOM",
         groomName: "Varun",
-        groomParents: "(Elder son of Smt. Aruna & Sri PVARC Murthy (Late))",
+        groomParents: "(Elder son of Srimathi Peddireddi Aruna & Sri PVARC Murthy (Late))",
         knotText: "FOREVER",
         brideCeremonialName: "Alekhya",
         brideRole: "BRIDE",
@@ -505,7 +510,12 @@ const translations = {
         btnShowerBlessings: "🌸 Shower Blessings on the Couple 🌸",
         toastBlessingThanks: "✨ Thank you for showering your heartfelt blessings on Varun & Alekhya! ✨",
         autoplayToggleTitle: "Toggle Auto-Slide (5s)",
+        autoplayResumeTitle: "Resume Auto-Slide",
+        autoplayPauseTitle: "Pause Auto-Slide",
         soundToggleTitle: "Toggle Wedding Music (Play/Pause)",
+        soundPlayingTitle: "Music: Playing (Click to Pause)",
+        soundPausedTitle: "Music: Paused (Click to Play)",
+        muhurthamReached: "✨ Subha Muhurtham • Blessed Forever ✨",
         navPrevTitle: "Previous (Left Arrow)",
         navNextTitle: "Next (Right Arrow)",
         vrathamViewTitle: "Toggle Mandapam View",
@@ -539,7 +549,7 @@ const translations = {
         hudMehandi: "🍃 सुरमयी मेहंदी संध्या एवं दीप उत्सव",
         hudSangeet: "🎵 सुरमयी संगीत संध्या एवं नृत्य उत्सव",
         hudVratham: "🥥 श्री सत्यनारायण स्वामी पावन व्रत एवं पूजा",
-        hudVenue: "🏛️ विवाह स्थल एवं निवास • Wedding Venues",
+        hudVenue: "🏛️ विवाह स्थल एवं निवास",
         skyViewBtn: "आकाश दर्शन",
 
         welcomeWaitingTitle: "<span class=\"cinema-family-line\">पेद्दिरेड्डी एवं अल्लाडा</span><span class=\"cinema-main-line\">विवाह निमंत्रण आपकी प्रतीक्षा कर रहा है</span>",
@@ -562,7 +572,7 @@ const translations = {
         groomCeremonialName: "वरुण",
         groomRole: "वर",
         groomName: "वरुण",
-        groomParents: "(श्रीमती अरुणा एवं श्री पी.वी.ए.आर.सी. मूर्ति (स्वर्गवासी) के ज्येष्ठ सुपुत्र)",
+        groomParents: "(श्रीमती पेद्दिरेड्डी अरुणा एवं श्री पी.वी.ए.आर.सी. मूर्ति (स्वर्गवासी) के ज्येष्ठ सुपुत्र)",
         knotText: "सदा संग",
         brideCeremonialName: "आलेख्या",
         brideRole: "वधू",
@@ -576,7 +586,7 @@ const translations = {
         muhurthamDateOnly: "रविवार, 20 दिसंबर",
         muhurthamTimeOnly: "प्रातःकाल 3:53 AM",
         muhurthamDate: "20 दिसंबर (रविवार) — प्रातःकाल 3:53 AM",
-        muhurthamLagnam: "धनुर्लग्न पुष्करांश सुमुहूर्त में (Raaga Convention)",
+        muhurthamLagnam: "धनुर्लग्न पुष्करांश सुमुहूर्त में (रागा कन्वेंशन)",
         daysLabel: "दिन",
         hoursLabel: "घंटे",
         minsLabel: "मिनट",
@@ -609,13 +619,13 @@ const translations = {
         pellikuturuDate: "17 दिसंबर · पूर्वाह्न 11:15 AM",
         pellikuturuTitleTe: "पेल्लिकूतुरु",
         pellikuturuTitleEn: "पेल्लिकूतुरु संस्कार",
-        pellikuturuVenue: "Raaga Convention",
+        pellikuturuVenue: "रागा कन्वेंशन",
         pellikuturuSub: "सर्वमंगल मांगल्ये शिवे सर्वार्थ साधिके<br>शरण्ये त्र्यम्बके गौरि नारायणि नमोऽस्तु ते",
         pellikuturuDesc: "वधू का मंगल शृंगार एवं श्री गौरी पूजन",
         pellikuturuFocusTitle: "विशेष",
         pellikuturuFocusDesc: "✦ पावन गौरी पूजन एवं मंगल आशीष&nbsp;✦",
         pellikuturuAttireTitle: "स्थान",
-        pellikuturuAttireDesc: "Raaga Convention • 11:15 AM",
+        pellikuturuAttireDesc: "रागा कन्वेंशन • 11:15 AM",
         pellikuturuCalBtn: "📅 कैलेंडर में जोड़ें",
 
         // 3. Mehandi
@@ -623,14 +633,14 @@ const translations = {
         mehandiDate: "17 दिसंबर · सायंकाल 5:00 PM",
         mehandiTitleTe: "मेहंदी उत्सव",
         mehandiTitleEn: "",
-        mehandiVenue: "Raaga Convention",
-        mehandiDressCode: "Dress Code: Green",
+        mehandiVenue: "रागा कन्वेंशन",
+        mehandiDressCode: "ड्रेस कोड: हरा रंग",
         mehandiSub: "सुरीले गीत एवं मेहंदी शृंगार",
         mehandiDesc: "मेहंदी के प्यारे रंग, सुरीले गीत एवं खुशियां",
         mehandiFocusTitle: "ड्रेस कोड",
         mehandiFocusDesc: "ड्रेस कोड: हरा रंग (Green) 🌿",
         mehandiAttireTitle: "ड्रेस कोड",
-        mehandiAttireDesc: "Green (हरा रंग)",
+        mehandiAttireDesc: "हरा रंग (Green)",
         mehandiCalBtn: "📅 कैलेंडर में जोड़ें",
 
         // 4. Haldi
@@ -638,14 +648,14 @@ const translations = {
         haldiDate: "18 दिसंबर · प्रातः 9:30 AM",
         haldiTitleTe: "हल्दी उत्सव",
         haldiTitleEn: "",
-        haldiVenue: "Raaga Convention",
-        haldiDressCode: "Dress Code: Yellow",
+        haldiVenue: "रागा कन्वेंशन",
+        haldiDressCode: "ड्रेस कोड: पीला रंग",
         haldiSub: "हल्दी के रंग एवं उल्लास",
         haldiDesc: "हल्दी की सुनहरी धूप, फूलों की फुहार एवं मुस्कान",
         haldiFocusTitle: "ड्रेस कोड",
         haldiFocusDesc: "ड्रेस कोड: पीला रंग (Yellow) 🌻",
         haldiAttireTitle: "ड्रेस कोड",
-        haldiAttireDesc: "Yellow (पीला रंग)",
+        haldiAttireDesc: "पीला रंग (Yellow)",
         haldiCalBtn: "📅 कैलेंडर में जोड़ें",
 
         // 5. Sangeet
@@ -654,7 +664,7 @@ const translations = {
         sangeetTitleTe: "संगीत संध्या",
         sangeetTitleEn: "रंगीन संगीत एवं नृत्य निशा",
         sangeetVenue: "रागा कन्वेंशन",
-        sangeetDressCode: "Dress Code: Shimmer & Glam",
+        sangeetDressCode: "ड्रेस कोड: शिमर एवं ग्लैम",
         sangeetSub: "नृत्य, संगीत एवं शाही दावत",
         sangeetDesc: "धमाकेदार संगीत, नृत्य एवं जश्न भरी हसीन रात",
         sangeetFocusTitle: "ड्रेस कोड",
@@ -682,13 +692,13 @@ const translations = {
         recDate: "19 दिसंबर · सायंकाल 7:00 PM",
         recTitleTe: "भव्य स्वागत",
         recTitleEn: "भव्य रिसेप्शन एवं प्रीतिभोज",
-        recVenue: "Raaga Convention",
+        recVenue: "रागा कन्वेंशन",
         recSub: "नवदंपति स्वागत एवं स्नेह भोज",
         recDesc: "नवदंपति का आदर-सत्कार एवं शाही प्रीतिभोज",
         recFocusTitle: "विशेष",
         recFocusDesc: "हार्दिक शुभकामनाएं एवं शाही भोज",
         recAttireTitle: "स्थान",
-        recAttireDesc: "Raaga Convention",
+        recAttireDesc: "रागा कन्वेंशन",
         recCalBtn: "📅 कैलेंडर में जोड़ें",
         recFeatureWelcome: "भव्य स्वागत एवं मंगल आशीष",
 
@@ -701,7 +711,7 @@ const translations = {
         pelliTimeLabel: "शुभ मुहूर्त",
         pelliTimeVal: "प्रातः 3:53 AM",
         pelliVenueLabel: "विवाह स्थल",
-        pelliVenueVal: "Raaga Convention",
+        pelliVenueVal: "रागा कन्वेंशन",
         pelliFocusDesc: "✦ सुमुहूर्त • पावन विवाह संस्कार&nbsp;✦",
         pelliCaption: "शुभ मुहूर्त • 3:53 AM",
 
@@ -718,7 +728,7 @@ const translations = {
         varAttireTitle: "स्थान",
         varAttireDesc: "वर के निवास पर • 10:00 AM",
         varCalBtn: "📅 कैलेंडर में जोड़ें",
-        varViewBackdrop: "दर्शन (View)",
+        varViewBackdrop: "मण्डप दर्शन",
 
         // Akshantalu
         akshantaluSub: "अक्षत बरसाकर आशीर्वाद दें",
@@ -729,15 +739,15 @@ const translations = {
 
         // Venue
         venueSub: "विवाह स्थल",
-        venueTitle: "Raaga Convention & निवास",
-        venueAddress: "<span class=\"venue-address-line\"><span class=\"venue-inline-icon\" aria-hidden=\"true\"><svg viewBox=\"0 0 24 24\" width=\"13\" height=\"13\" fill=\"none\" class=\"venue-custom-svg\"><path d=\"M12 2 L12 4.5\" stroke=\"currentColor\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><path d=\"M4 8.5 L12 4.5 L20 8.5\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><line x1=\"3\" y1=\"9.5\" x2=\"21\" y2=\"9.5\" stroke=\"currentColor\" stroke-width=\"1.5\"/><line x1=\"6\" y1=\"9.5\" x2=\"6\" y2=\"17.5\" stroke=\"currentColor\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"10\" y1=\"9.5\" x2=\"10\" y2=\"17.5\" stroke=\"currentColor\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"14\" y1=\"9.5\" x2=\"14\" y2=\"17.5\" stroke=\"currentColor\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"18\" y1=\"9.5\" x2=\"18\" y2=\"17.5\" stroke=\"currentColor\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"4.5\" y1=\"17.5\" x2=\"19.5\" y2=\"17.5\" stroke=\"currentColor\" stroke-width=\"1.5\"/><line x1=\"2.5\" y1=\"20\" x2=\"21.5\" y2=\"20\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\"/></svg></span> मुख्य स्थल: Raaga Convention, <span class=\"no-wrap-text\">Main Highway Junction</span></span><br><span class=\"venue-address-line\"><span class=\"venue-inline-icon venue-home-icon\" aria-hidden=\"true\"><svg viewBox=\"0 0 24 24\" width=\"13\" height=\"13\" fill=\"none\" class=\"venue-custom-svg\"><path d=\"M3 10.5 L12 3 L21 10.5\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M5 9.5 V19 C5 19.8 5.7 20.5 6.5 20.5 H17.5 C18.3 20.5 19 19.8 19 19 V9.5\" stroke=\"currentColor\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><path d=\"M9.5 20.5 V13.5 C9.5 12.7 10.2 12 11 12 H13 C13.8 12 14.5 12.7 14.5 13.5 V20.5\" stroke=\"currentColor\" stroke-width=\"1.6\"/></svg></span> निवास: वर के निवास पर, Private Family Suite</span>",
+        venueTitle: "रागा कन्वेंशन एवं निवास",
+        venueAddress: "<span class=\"venue-address-line\"><span class=\"venue-inline-icon\" aria-hidden=\"true\"><svg viewBox=\"0 0 24 24\" width=\"13\" height=\"13\" fill=\"none\" class=\"venue-custom-svg\"><path d=\"M12 2 L12 4.5\" stroke=\"currentColor\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><path d=\"M4 8.5 L12 4.5 L20 8.5\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><line x1=\"3\" y1=\"9.5\" x2=\"21\" y2=\"9.5\" stroke=\"currentColor\" stroke-width=\"1.5\"/><line x1=\"6\" y1=\"9.5\" x2=\"6\" y2=\"17.5\" stroke=\"currentColor\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"10\" y1=\"9.5\" x2=\"10\" y2=\"17.5\" stroke=\"currentColor\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"14\" y1=\"9.5\" x2=\"14\" y2=\"17.5\" stroke=\"currentColor\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"18\" y1=\"9.5\" x2=\"18\" y2=\"17.5\" stroke=\"currentColor\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"4.5\" y1=\"17.5\" x2=\"19.5\" y2=\"17.5\" stroke=\"currentColor\" stroke-width=\"1.5\"/><line x1=\"2.5\" y1=\"20\" x2=\"21.5\" y2=\"20\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\"/></svg></span> मुख्य स्थल: रागा कन्वेंशन, <span class=\"no-wrap-text\">मेन हाईवे जंक्शन</span></span><br><span class=\"venue-address-line\"><span class=\"venue-inline-icon venue-home-icon\" aria-hidden=\"true\"><svg viewBox=\"0 0 24 24\" width=\"13\" height=\"13\" fill=\"none\" class=\"venue-custom-svg\"><path d=\"M3 10.5 L12 3 L21 10.5\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M5 9.5 V19 C5 19.8 5.7 20.5 6.5 20.5 H17.5 C18.3 20.5 19 19.8 19 19 V9.5\" stroke=\"currentColor\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><path d=\"M9.5 20.5 V13.5 C9.5 12.7 10.2 12 11 12 H13 C13.8 12 14.5 12.7 14.5 13.5 V20.5\" stroke=\"currentColor\" stroke-width=\"1.6\"/></svg></span> निवास: वर के निवास पर, निजी पारिवारिक निवास</span>",
         venueViewBtn: "स्थल दर्शन",
-        btnOpenMaps: "गूगल मैप्स में देखें (Raaga Convention)",
+        btnOpenMaps: "गूगल मैप्स में देखें (रागा कन्वेंशन)",
         btnOpenMapsRaaga: "रागा कन्वेंशन गूगल मैप्स",
         btnOpenMapsHome: "वर के निवास का गूगल मैप्स",
-        venueContactsTitle: "संपर्क सूत्र • Contact Details",
-        contactBrideBadge: "वधू पक्ष • Bride Side",
-        contactGroomBadge: "वर पक्ष • Groom Side",
+        venueContactsTitle: "संपर्क सूत्र",
+        contactBrideBadge: "वधू पक्ष",
+        contactGroomBadge: "वर पक्ष",
         familyViewBtn: "परिवार दर्शन",
         btnCopyAddress: "📋 पता कॉपी करें",
 
@@ -758,7 +768,12 @@ const translations = {
         btnShowerBlessings: "🌸 नवदंपति को आशीष दें 🌸",
         toastBlessingThanks: "✨ वर-वधू को आपके पावन आशीष के लिए सहृदय धन्यवाद! ✨",
         autoplayToggleTitle: "ऑटो-स्लाइड चालू / बंद करें",
+        autoplayResumeTitle: "ऑटो-स्लाइड शुरू करें",
+        autoplayPauseTitle: "ऑटो-स्लाइड रोकें",
         soundToggleTitle: "विवाह संगीत चालू / बंद करें",
+        soundPlayingTitle: "संगीत: चल रहा है (रोकने के लिए क्लिक करें)",
+        soundPausedTitle: "संगीत: रुका हुआ है (चलाने के लिए क्लिक करें)",
+        muhurthamReached: "✨ शुभ मुहूर्त संपन्न • सदा मंगलमय ✨",
         navPrevTitle: "पिछला दृश्य (बायां तीर)",
         navNextTitle: "अगला दृश्य (दायां तीर)",
         vrathamViewTitle: "मंडप दर्शन",
@@ -862,9 +877,18 @@ class WeddingI18n {
             }
         });
 
-        // Notify sound engine to update music track title in new language
+        // Notify sound engine, countdown, and autoplay button in new language
         if (window.royalSound && typeof window.royalSound.updateUI === 'function') {
             window.royalSound.updateUI();
+        }
+        if (window.muhurthamCountdown && typeof window.muhurthamCountdown.update === 'function') {
+            window.muhurthamCountdown.update();
+        }
+        if (window.singleScreenApp && window.singleScreenApp.autoplayBtn) {
+            const key = window.singleScreenApp.isAutoPlaying && !window.singleScreenApp.isPaused
+                ? 'autoplayPauseTitle'
+                : 'autoplayResumeTitle';
+            window.singleScreenApp.autoplayBtn.setAttribute('title', dict[key] || dict.autoplayToggleTitle || '');
         }
     }
 }
