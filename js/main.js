@@ -777,4 +777,97 @@ document.addEventListener('DOMContentLoaded', () => {
             });
         } catch (err) {}
     }
+
+    // ==========================================================================
+    // 10. SMOOTH ANIMATED BEATING LOVE HEART FAVICON (64x64 HI-DPI CANVAS)
+    // ==========================================================================
+    function initAnimatedHeartFavicon() {
+        const favLink = document.getElementById('dynamic-favicon') || document.querySelector("link[rel*='icon']");
+        if (!favLink) return;
+
+        const canvas = document.createElement('canvas');
+        canvas.width = 64;
+        canvas.height = 64;
+        const ctx = canvas.getContext('2d');
+        if (!ctx) return;
+
+        favLink.type = 'image/png';
+        const startTime = performance.now();
+        const cycleMs = 1500;
+        let lastFrameTime = -100;
+
+        function drawHeartFrame(now) {
+            requestAnimationFrame(drawHeartFrame);
+            if (now - lastFrameTime < 50) return; // Smooth ~20 fps without tab-icon frame drops
+            lastFrameTime = now;
+
+            const t = ((now - startTime) % cycleMs) / cycleMs;
+            // Smooth, organic breathing heartbeat curve (no abrupt blinking)
+            const wave = 0.5 - 0.5 * Math.cos(t * Math.PI * 2);
+            const ease = Math.pow(wave, 0.85);
+
+            const scale = 0.68 + ease * 0.32;
+            const haloAlpha = 0.18 + ease * 0.52;
+
+            ctx.clearRect(0, 0, 64, 64);
+
+            // Soft romantic radial rose-gold aura
+            const halo = ctx.createRadialGradient(32, 33, 6, 32, 33, 30);
+            halo.addColorStop(0, `rgba(244, 63, 94, ${haloAlpha})`);
+            halo.addColorStop(0.6, `rgba(254, 240, 138, ${haloAlpha * 0.4})`);
+            halo.addColorStop(1, 'rgba(244, 63, 94, 0)');
+            ctx.fillStyle = halo;
+            ctx.fillRect(0, 0, 64, 64);
+
+            // Smooth expanding subtle love ring wave
+            const ringRadius = 18 + t * 12;
+            const ringAlpha = Math.max(0, (1 - t) * 0.55);
+            ctx.beginPath();
+            ctx.arc(32, 33, ringRadius, 0, Math.PI * 2);
+            ctx.strokeStyle = `rgba(254, 240, 138, ${ringAlpha})`;
+            ctx.lineWidth = 1.6;
+            ctx.stroke();
+
+            // Smoothly pulsing crimson-rose heart with bright gold rim
+            ctx.save();
+            ctx.translate(32, 33);
+            ctx.scale(scale, scale);
+
+            ctx.beginPath();
+            ctx.moveTo(0, 22.5);
+            ctx.bezierCurveTo(-3, 20, -26.5, 4.5, -26.5, -10);
+            ctx.bezierCurveTo(-26.5, -19.8, -18.2, -25.8, -9.4, -25.8);
+            ctx.bezierCurveTo(-4.1, -25.8, -1, -22.2, 0, -18.6);
+            ctx.bezierCurveTo(1, -22.2, 4.1, -25.8, 9.4, -25.8);
+            ctx.bezierCurveTo(18.2, -25.8, 26.5, -19.8, 26.5, -10);
+            ctx.bezierCurveTo(26.5, 4.5, 3, 20, 0, 22.5);
+            ctx.closePath();
+
+            const grad = ctx.createLinearGradient(-20, -24, 20, 24);
+            grad.addColorStop(0, ease > 0.5 ? '#FF6B8B' : '#FB7185');
+            grad.addColorStop(0.45, '#E11D48');
+            grad.addColorStop(1, '#9F1239');
+            ctx.fillStyle = grad;
+            ctx.fill();
+
+            ctx.lineWidth = 2.6;
+            ctx.strokeStyle = `rgba(254, 240, 138, ${0.82 + ease * 0.18})`;
+            ctx.stroke();
+
+            // Specular gloss highlight on upper-left lobe
+            ctx.beginPath();
+            ctx.ellipse(-10.2, -13.4, 5.2, 2.8, -0.55, 0, Math.PI * 2);
+            ctx.fillStyle = `rgba(255, 255, 255, ${0.38 + ease * 0.22})`;
+            ctx.fill();
+            ctx.restore();
+
+            try {
+                favLink.href = canvas.toDataURL('image/png');
+            } catch (e) {}
+        }
+
+        requestAnimationFrame(drawHeartFrame);
+    }
+
+    initAnimatedHeartFavicon();
 });
