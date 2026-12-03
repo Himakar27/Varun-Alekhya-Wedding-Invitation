@@ -6108,319 +6108,262 @@ body[data-theme-mode="dark"] .pellikuturu-grand-title {
 }
 
 /* ==========================================================================
-   LIGHT THEME: INITIAL EARPHONE-TO-DEVICE PLUGGING ANIMATION MODAL
+   CINEMATIC MOVIE-TITLE WELCOME & AUDIO ENABLE OVERLAY (NO CARD / NO ANIMATIONS)
    ========================================================================== */
 .earphone-plug-modal-overlay {
-    position: absolute;
+    position: fixed;
     inset: 0;
-    z-index: 60;
+    width: 100vw;
+    height: 100vh;
+    height: 100dvh;
+    z-index: 99999;
     display: flex;
     align-items: center;
     justify-content: center;
-    background: radial-gradient(circle at center, rgba(35, 20, 10, 0.45) 0%, rgba(15, 8, 4, 0.72) 100%);
-    backdrop-filter: blur(10px);
-    -webkit-backdrop-filter: blur(10px);
+    background: radial-gradient(circle at center, rgba(20, 10, 5, 0.72) 0%, rgba(6, 3, 1, 0.90) 100%);
+    backdrop-filter: blur(12px) saturate(1.1);
+    -webkit-backdrop-filter: blur(12px) saturate(1.1);
     opacity: 1;
     visibility: visible;
-    transition: opacity 0.45s cubic-bezier(0.4, 0, 0.2, 1), visibility 0.45s ease, transform 0.45s cubic-bezier(0.4, 0, 0.2, 1);
     pointer-events: auto;
-    padding: 16px;
+    padding: 52px 20px 24px;
     box-sizing: border-box;
+    user-select: none;
+    -webkit-user-select: none;
 }
 
 .earphone-plug-modal-overlay.notice-dismissed {
+    display: none !important;
     opacity: 0;
     visibility: hidden;
-    transform: scale(0.94);
     pointer-events: none;
 }
 
-.earphone-plug-card {
+/* Open Cinematic Stage (Zero Card / Zero Box) */
+.cinematic-entrance-stage {
     position: relative;
     width: 100%;
-    max-width: 360px;
-    background: linear-gradient(155deg, rgba(255, 253, 248, 0.98) 0%, rgba(254, 248, 238, 0.96) 50%, rgba(255, 244, 228, 0.98) 100%);
-    border: 1.5px solid rgba(217, 119, 6, 0.45);
-    border-radius: 22px;
-    box-shadow: 
-        0 20px 50px rgba(78, 30, 8, 0.22),
-        0 0 35px rgba(245, 158, 11, 0.2),
-        inset 0 1px 0 rgba(255, 255, 255, 0.9);
-    padding: clamp(16px, 2.8vh, 22px) clamp(16px, 3vw, 24px);
+    max-width: 820px;
+    max-height: 100%;
+    overflow-y: auto;
+    scrollbar-width: none;
+    background: transparent !important;
+    border: none !important;
+    box-shadow: none !important;
+    padding: 8px 4px;
     display: flex;
     flex-direction: column;
     align-items: center;
+    justify-content: center;
     text-align: center;
-    gap: 12px;
-    animation: ep-card-enter 0.5s cubic-bezier(0.16, 1, 0.3, 1) both;
+    gap: clamp(18px, 3vh, 26px);
+    box-sizing: border-box;
 }
 
-@keyframes ep-card-enter {
-    from {
-        opacity: 0;
-        transform: translateY(18px) scale(0.92);
-    }
-    to {
-        opacity: 1;
-        transform: translateY(0) scale(1);
-    }
+.cinematic-entrance-stage::-webkit-scrollbar {
+    display: none;
 }
 
-/* Earphone Animation Stage */
-.earphone-anim-stage {
+/* Cinematic Movie Title Lockup */
+.welcome-title-highlight-wrap {
     width: 100%;
-    max-width: 210px;
-    height: auto;
+    padding: 0;
+    background: transparent;
+    border: none;
+    box-shadow: none;
+    box-sizing: border-box;
+}
+
+.welcome-crest-ornament {
     display: flex;
     align-items: center;
     justify-content: center;
-    filter: drop-shadow(0 4px 14px rgba(180, 83, 9, 0.25));
-    margin-top: 2px;
+    gap: 14px;
+    margin-bottom: clamp(10px, 1.8vh, 16px);
 }
 
-.earphone-plug-svg {
-    width: 100%;
-    height: auto;
-    max-height: 160px;
-    display: block;
-    overflow: visible;
+.w-crest-line {
+    width: clamp(50px, 14vw, 110px);
+    height: 1px;
+    background: linear-gradient(90deg, transparent, rgba(254, 240, 138, 0.85));
 }
 
-/* 1. Jack Up-Down Plugging Motion */
-.earphone-plug-svg .ep-jack-group {
-    transform-origin: 120px 145px;
-    animation: ep-plug-motion 3.2s cubic-bezier(0.45, 0.05, 0.55, 0.95) infinite;
+.w-crest-line:last-child {
+    background: linear-gradient(90deg, rgba(254, 240, 138, 0.85), transparent);
 }
 
-@keyframes ep-plug-motion {
-    0%, 15% {
-        transform: translateY(22px);
-    }
-    30%, 82% {
-        transform: translateY(0);
-    }
-    94%, 100% {
-        transform: translateY(22px);
-    }
+.w-crest-gem {
+    font-size: 0.92rem;
+    color: #FDE047;
+    letter-spacing: 2px;
+    text-shadow: 0 0 12px rgba(245, 158, 11, 0.8);
 }
 
-/* 2. Connection Pulse Flash at the Audio Port */
-.earphone-plug-svg .ep-plug-pulse-ring {
-    transform-origin: 120px 129px;
-    animation: ep-port-flash 3.2s ease-out infinite;
-}
-
-@keyframes ep-port-flash {
-    0%, 28% {
-        opacity: 0;
-        transform: scale(0.2);
-    }
-    31% {
-        opacity: 1;
-        transform: scale(0.8);
-    }
-    42% {
-        opacity: 0;
-        transform: scale(2.2);
-    }
-    100% {
-        opacity: 0;
-        transform: scale(2.2);
-    }
-}
-
-/* 3. Screen Equalizer Bars Dance (Active when connected) */
-.earphone-plug-svg .ep-equalizer-bars {
-    transform-origin: 120px 100px;
-}
-
-.earphone-plug-svg .ep-bar {
-    transform-origin: bottom;
-    animation: ep-bar-bounce 3.2s ease-in-out infinite;
-}
-
-.earphone-plug-svg .ep-bar-1 { animation-delay: 0.05s; }
-.earphone-plug-svg .ep-bar-2 { animation-delay: 0.15s; }
-.earphone-plug-svg .ep-bar-3 { animation-delay: 0.25s; }
-.earphone-plug-svg .ep-bar-4 { animation-delay: 0.10s; }
-.earphone-plug-svg .ep-bar-5 { animation-delay: 0.20s; }
-.earphone-plug-svg .ep-bar-6 { animation-delay: 0.30s; }
-.earphone-plug-svg .ep-bar-7 { animation-delay: 0.12s; }
-
-@keyframes ep-bar-bounce {
-    0%, 28% {
-        transform: scaleY(0.18);
-        opacity: 0.4;
-    }
-    34%, 80% {
-        transform: scaleY(1);
-        opacity: 1;
-    }
-    40%, 60% {
-        transform: scaleY(0.5);
-    }
-    50%, 72% {
-        transform: scaleY(1.15);
-    }
-    92%, 100% {
-        transform: scaleY(0.18);
-        opacity: 0.4;
-    }
-}
-
-/* 4. Sound Arcs radiating from earbuds */
-.earphone-plug-svg .ep-sound-arcs-left .ep-arc,
-.earphone-plug-svg .ep-sound-arcs-right .ep-arc {
-    animation: ep-arc-wave 3.2s ease-out infinite;
-}
-
-.earphone-plug-svg .ep-arc-1 { animation-delay: 0.35s; }
-.earphone-plug-svg .ep-arc-2 { animation-delay: 0.48s; }
-.earphone-plug-svg .ep-arc-3 { animation-delay: 0.62s; }
-
-@keyframes ep-arc-wave {
-    0%, 30% {
-        opacity: 0;
-        transform: scale(0.7);
-    }
-    36% {
-        opacity: 0.95;
-    }
-    60% {
-        opacity: 0.85;
-    }
-    82% {
-        opacity: 0.4;
-    }
-    90%, 100% {
-        opacity: 0;
-        transform: scale(1.1);
-    }
-}
-
-/* 5. Ambient Glow */
-.earphone-plug-svg .ep-ambient-glow {
-    animation: ep-ambient-pulse 3.2s ease-in-out infinite;
-}
-
-@keyframes ep-ambient-pulse {
-    0%, 28% {
-        opacity: 0.15;
-        transform: scale(0.9);
-    }
-    35%, 80% {
-        opacity: 0.85;
-        transform: scale(1.08);
-    }
-    92%, 100% {
-        opacity: 0.15;
-        transform: scale(0.9);
-    }
-}
-
-/* Text Content - Clear, Crisp & High-Contrast Typography */
-.earphone-plug-text {
+.welcome-waiting-title {
+    margin: 0 !important;
+    padding: 0 !important;
+    text-align: center !important;
     display: flex;
     flex-direction: column;
-    gap: 6px;
-    padding: 0 4px;
+    align-items: center;
+    gap: clamp(6px, 1.2vh, 10px);
 }
 
-.earphone-plug-title {
-    font-family: 'Plus Jakarta Sans', 'Montserrat', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif !important;
-    font-size: clamp(1.02rem, 2.6vw, 1.18rem) !important;
+.cinema-family-line {
+    display: block;
+    font-family: 'Cinzel', 'Playfair Display', Georgia, serif !important;
+    font-size: clamp(1.02rem, 2.5vw, 1.48rem) !important;
     font-weight: 800 !important;
-    line-height: 1.4 !important;
-    letter-spacing: -0.015em !important;
-    margin: 0 !important;
-    color: #451A03 !important;
-    background: none !important;
-    -webkit-background-clip: initial !important;
-    -webkit-text-fill-color: #451A03 !important;
-    filter: none !important;
-    text-shadow: none !important;
-    text-align: center !important;
+    text-transform: uppercase;
+    letter-spacing: 0.24em !important;
+    line-height: 1.3 !important;
+    color: #FEF08A !important;
+    text-shadow:
+        0 2px 16px rgba(245, 158, 11, 0.72),
+        0 2px 6px rgba(0, 0, 0, 0.95) !important;
 }
 
+.cinema-main-line {
+    display: block;
+    font-family: 'Playfair Display', 'Cinzel', Georgia, serif !important;
+    font-size: clamp(1.85rem, 5vw, 3.1rem) !important;
+    font-weight: 900 !important;
+    line-height: 1.18 !important;
+    letter-spacing: 0.02em !important;
+    text-wrap: balance;
+    background: linear-gradient(180deg, #FFFFFF 0%, #FFFBEB 28%, #FEF08A 62%, #F59E0B 90%, #D97706 100%) !important;
+    -webkit-background-clip: text !important;
+    -webkit-text-fill-color: transparent !important;
+    filter:
+        drop-shadow(0 4px 22px rgba(245, 158, 11, 0.48))
+        drop-shadow(0 3px 8px rgba(0, 0, 0, 0.92)) !important;
+}
+
+.welcome-title-glow-bar {
+    width: clamp(160px, 42vw, 340px);
+    height: 2px;
+    margin: clamp(12px, 2vh, 18px) auto 0;
+    background: linear-gradient(90deg, transparent, rgba(245, 158, 11, 0.7), #FFFBEB, rgba(245, 158, 11, 0.7), transparent);
+    border-radius: 999px;
+    box-shadow: 0 0 18px rgba(254, 240, 138, 0.8);
+}
+
+/* Simple Audio Prompt Text with Crisp Vector Sound Icon */
 .earphone-plug-sub {
+    display: inline-flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+    gap: 8px !important;
     font-family: 'Plus Jakarta Sans', 'Montserrat', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif !important;
-    font-size: clamp(0.82rem, 2.2vw, 0.92rem) !important;
+    font-size: clamp(0.84rem, 2.1vw, 0.96rem) !important;
     font-weight: 500 !important;
-    color: #78350F !important;
+    color: rgba(254, 249, 195, 0.85) !important;
     margin: 0 !important;
     line-height: 1.45 !important;
-    letter-spacing: 0.01em !important;
+    letter-spacing: 0.03em !important;
     text-align: center !important;
+    text-shadow: 0 2px 8px rgba(0, 0, 0, 0.85);
 }
 
-html[lang="te"] .earphone-plug-title,
-html[lang="te"] .earphone-plug-sub {
+.audio-hint-svg-wrap {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    color: #FDE047;
+    opacity: 0.9;
+    flex-shrink: 0;
+}
+
+html[lang="te"] .earphone-plug-sub,
+html[lang="te"] .earphone-plug-btn {
     font-family: 'Gautami', 'Mandali', 'Suranna', -apple-system, sans-serif !important;
+    letter-spacing: 0.01em !important;
 }
 
-html[lang="hi"] .earphone-plug-title,
-html[lang="hi"] .earphone-plug-sub {
+html[lang="te"] .welcome-waiting-title,
+html[lang="te"] .cinema-family-line,
+html[lang="te"] .cinema-main-line {
+    font-family: 'Suranna', 'Gautami', 'Mandali', serif !important;
+    text-transform: none !important;
+    letter-spacing: 0.02em !important;
+}
+
+html[lang="hi"] .earphone-plug-sub,
+html[lang="hi"] .earphone-plug-btn {
     font-family: 'Plus Jakarta Sans', -apple-system, sans-serif !important;
+    letter-spacing: 0.01em !important;
 }
 
-/* OK Button - Radiant Royal Gold Pill */
+html[lang="hi"] .welcome-waiting-title,
+html[lang="hi"] .cinema-family-line,
+html[lang="hi"] .cinema-main-line {
+    font-family: 'Rozha One', 'Cinzel', 'Playfair Display', serif !important;
+    text-transform: none !important;
+    letter-spacing: 0.02em !important;
+}
+
+/* Minimal Refined Gold Outline Pill Button */
 .earphone-plug-btn {
     position: relative;
     display: inline-flex;
     align-items: center;
     justify-content: center;
-    gap: 6px;
-    padding: 10px 32px;
-    min-width: 140px;
+    gap: 8px;
+    padding: 9px 26px;
+    min-width: 132px;
     border-radius: 999px;
-    background: linear-gradient(135deg, #F59E0B 0%, #D97706 45%, #B45309 100%);
-    border: 1.5px solid rgba(255, 255, 255, 0.85);
-    color: #FFFFFF;
-    font-family: var(--font-ui), sans-serif;
-    font-size: 1rem;
-    font-weight: 800;
-    letter-spacing: 0.5px;
+    background: rgba(254, 240, 138, 0.12);
+    backdrop-filter: blur(8px);
+    -webkit-backdrop-filter: blur(8px);
+    border: 1px solid rgba(254, 240, 138, 0.55);
+    color: #FEF08A;
+    font-family: 'Plus Jakarta Sans', 'Montserrat', sans-serif;
+    font-size: 0.90rem;
+    font-weight: 700;
+    letter-spacing: 0.06em;
     cursor: pointer;
-    box-shadow: 
-        0 6px 18px rgba(180, 83, 9, 0.35),
-        0 0 20px rgba(245, 158, 11, 0.4);
-    text-shadow: 0 1px 2px rgba(69, 26, 3, 0.5);
-    transition: transform 0.25s cubic-bezier(0.175, 0.885, 0.32, 1.275), box-shadow 0.25s ease;
-    overflow: hidden;
+    box-shadow: 0 4px 16px rgba(0, 0, 0, 0.35);
     margin-top: 2px;
 }
 
 .earphone-plug-btn:hover {
-    transform: scale(1.05);
-    box-shadow: 
-        0 8px 24px rgba(180, 83, 9, 0.45),
-        0 0 28px rgba(245, 158, 11, 0.65);
+    background: rgba(254, 240, 138, 0.22);
+    border-color: rgba(255, 251, 235, 0.85);
+    color: #FFFBEB;
 }
 
-.earphone-plug-btn:active {
-    transform: scale(0.97);
+.earphone-plug-btn .ep-btn-arrow {
+    flex-shrink: 0;
+    opacity: 0.9;
 }
 
-.earphone-plug-btn .ep-btn-diya {
-    font-size: 1.05rem;
-    filter: drop-shadow(0 0 4px rgba(245, 158, 11, 0.8));
+@media (max-width: 600px) {
+    .cinematic-entrance-stage {
+        gap: 16px;
+    }
+    .cinema-family-line {
+        font-size: clamp(0.95rem, 3.8vw, 1.15rem) !important;
+        letter-spacing: 0.14em !important;
+    }
+    .cinema-main-line {
+        font-size: clamp(1.62rem, 7.2vw, 2.2rem) !important;
+        line-height: 1.2 !important;
+    }
+    .earphone-plug-sub {
+        font-size: 0.88rem !important;
+    }
 }
 
 @media (max-height: 640px) {
-    .earphone-plug-card {
-        padding: 10px 14px;
-        gap: 8px;
-        max-width: 320px;
+    .cinematic-entrance-stage {
+        gap: 12px;
     }
-    .earphone-anim-stage {
-        max-width: 170px;
-    }
-    .earphone-plug-svg {
-        max-height: 125px;
+    .cinema-main-line {
+        font-size: clamp(1.45rem, 5.5vw, 2.05rem) !important;
     }
     .earphone-plug-btn {
-        padding: 7px 24px;
-        font-size: 0.92rem;
+        padding: 9px 32px;
+        font-size: 0.94rem;
     }
 }
 
@@ -7650,7 +7593,7 @@ html[lang="te"] .family-blessing-btn,
 html[lang="te"] .pelli-sacred-sloka,
 html[lang="te"] .pellikuturu-sacred-sloka,
 html[lang="te"] .family-sacred-shloka,
-html[lang="te"] p:not(.earphone-plug-sub),
+html[lang="te"] p:not(.earphone-plug-sub):not(.earphone-plug-title):not(.welcome-best-quote),
 html[lang="te"] button:not(.earphone-plug-btn),
 html[lang="te"] a {
     font-family: 'Suranna', 'Gautami', 'Mandali', serif !important;
@@ -7742,6 +7685,7 @@ html[lang="hi"] .venue-view-bg-btn,
 html[lang="hi"] .family-view-bg-btn,
 html[lang="hi"] .venue-map-btn,
 html[lang="hi"] .family-blessing-btn,
+html[lang="hi"] .welcome-best-quote,
 html[lang="hi"] .earphone-plug-title,
 html[lang="hi"] .earphone-plug-sub,
 html[lang="hi"] p,
