@@ -476,7 +476,9 @@ class RoyalWeddingSoundEngine {
             if (glyph) {
                 glyph.textContent = isActive ? '🎵' : '🔇';
             }
-            soundPill.title = isActive ? "Music: Playing (Click to Pause)" : "Music: Paused (Click to Play)";
+            soundPill.title = isActive
+                ? ((window.weddingI18n && window.weddingI18n.get('soundPlayingTitle')) || "Music: Playing (Click to Pause)")
+                : ((window.weddingI18n && window.weddingI18n.get('soundPausedTitle')) || "Music: Paused (Click to Play)");
         }
     }
 }
