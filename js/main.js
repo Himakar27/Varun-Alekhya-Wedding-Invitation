@@ -339,6 +339,8 @@ document.addEventListener('DOMContentLoaded', () => {
             }, { passive: true });
 
             window.addEventListener('touchend', (e) => {
+                const welcomeOverlay = document.getElementById('earphone-plug-modal-overlay');
+                if (welcomeOverlay && !welcomeOverlay.classList.contains('notice-dismissed')) return;
                 if (!e.changedTouches || !e.changedTouches[0]) return;
                 const deltaX = e.changedTouches[0].clientX - touchStartX;
                 const deltaY = e.changedTouches[0].clientY - touchStartY;
@@ -357,6 +359,8 @@ document.addEventListener('DOMContentLoaded', () => {
 
             // Keyboard Navigation (Arrow Keys & Space)
             window.addEventListener('keydown', (e) => {
+                const welcomeOverlay = document.getElementById('earphone-plug-modal-overlay');
+                if (welcomeOverlay && !welcomeOverlay.classList.contains('notice-dismissed')) return;
                 if (e.key === 'ArrowRight' || e.key === 'ArrowDown') {
                     e.preventDefault();
                     this.goToScene(this.currentIndex + 1, 'next');
@@ -624,169 +628,39 @@ document.addEventListener('DOMContentLoaded', () => {
     window.singleScreenApp = singleScreenApp;
 
     // ==========================================================================
-    // 8. DEVOTIONAL SRI CHAKRA LANDING PORTAL CONTROLLER
+    // 8. INITIAL WELCOME & AUDIO ENABLE OVERLAY CONTROLLER
     // ==========================================================================
-    const landingPortal = document.getElementById('devotional-landing-portal');
-    const chakraTrigger = document.getElementById('sri-chakra-trigger');
-    const chakraEnterBtn = document.getElementById('sri-chakra-enter-btn');
-    const hudChakraBtn = document.getElementById('hud-sri-chakra-btn');
     const earphoneModalOverlay = document.getElementById('earphone-plug-modal-overlay');
     const earphoneOkBtn = document.getElementById('earphone-ok-btn');
-    const sriChakraHandHint = document.getElementById('sri-chakra-hand-tap-hint');
-    let hasEnteredPortal = false;
-    let handTapTimer = null;
 
-    // Schedule Guided Hand Tap Hint on Sri Chakra (Reveals after 5 seconds of idle contemplation)
-    function scheduleSriChakraHandTapHint(delayMs = 10000) {
-        if (handTapTimer) clearTimeout(handTapTimer);
-        handTapTimer = setTimeout(() => {
-            const portal = document.getElementById('devotional-landing-portal');
-            const handHint = document.getElementById('sri-chakra-hand-tap-hint');
-            if (handHint && portal && !portal.classList.contains('portal-dismissed') && !hasEnteredPortal) {
-                handHint.classList.add('hand-hint-visible');
-            }
-        }, delayMs);
+    // Pause auto-play while welcome overlay is visible so Scene 0 starts fresh on Continue
+    if (earphoneModalOverlay && !earphoneModalOverlay.classList.contains('notice-dismissed') && singleScreenApp) {
+        singleScreenApp.isAutoPlaying = false;
+        singleScreenApp.pauseTimer(true);
     }
 
-    // Dismiss Earphone Modal & Start Sri Chakra Gayatri Mantra Audio (Strictly on Continue Click)
-    function dismissEarphoneModalAndStartAudio() {
+    // Dismiss Welcome Overlay & Enable Main Wedding Audio (Strictly on Continue Click)
+    function dismissWelcomeOverlayAndStartAudio() {
         if (earphoneModalOverlay) {
             earphoneModalOverlay.classList.add('notice-dismissed');
+            earphoneModalOverlay.setAttribute('aria-hidden', 'true');
         }
         if (sound) {
             sound.init();
-            if (sound.chakraAudio) {
-                sound.chakraAudio.loop = false;
-                sound.chakraAudio.muted = sound.isMuted;
-                sound.chakraAudio.volume = sound.isMuted ? 0 : sound.volume;
-                sound.chakraAudio.addEventListener('ended', () => {
-                    const portal = document.getElementById('devotional-landing-portal');
-                    if (portal && !portal.classList.contains('portal-dismissed') && !hasEnteredPortal) {
-                        enterDevotionalPortal();
-                    }
-                }, { once: true });
-            }
-            sound.playChakraAudio();
+            sound.startMusic();
+        }
+        if (singleScreenApp) {
+            singleScreenApp.isAutoPlaying = true;
+            singleScreenApp.isPaused = false;
+            singleScreenApp.goToScene(0, 'init');
+            singleScreenApp.resumeTimer(true);
         }
     }
 
     if (earphoneOkBtn) {
         earphoneOkBtn.addEventListener('click', (e) => {
             e.stopPropagation();
-            dismissEarphoneModalAndStartAudio();
-        });
-    }
-
-    // Pause auto-play while on landing portal so Scene 0 starts fresh on entrance
-    if (landingPortal && singleScreenApp) {
-        singleScreenApp.isAutoPlaying = false;
-        if (singleScreenApp.timer) {
-            clearInterval(singleScreenApp.timer);
-            singleScreenApp.timer = null;
-        }
-    }
-
-    // Tap Sri Chakra -> Stop Chakra Audio, Sound Shankham & Start Inner Wedding Anthem
-    function enterDevotionalPortal() {
-        if (hasEnteredPortal) return;
-        hasEnteredPortal = true;
-
-        if (handTapTimer) {
-            clearTimeout(handTapTimer);
-            handTapTimer = null;
-        }
-        const handHint = document.getElementById('sri-chakra-hand-tap-hint');
-        if (handHint) {
-            handHint.classList.remove('hand-hint-visible');
-        }
-
-        // Stop Chakra Audio completely, sound Shankham, start Inner Wedding Anthem
-        if (sound) {
-            sound.pauseChakraAudio(0);
-            sound.init();
-            sound.playShankham();
-            sound.startMusic();
-        }
-
-        // Sacred Particle Shower (Akshantalu) from center of Sri Chakra
-        if (particles) {
-            const rect = chakraTrigger ? chakraTrigger.getBoundingClientRect() : null;
-            const cx = rect ? (rect.left + rect.width / 2) : (window.innerWidth / 2);
-            const cy = rect ? (rect.top + rect.height / 2) : (window.innerHeight * 0.42);
-            particles.showerBlessings(cx, cy);
-        }
-
-        // Cinematic Fast Rotation & Hyper-Zoom Warp
-        if (landingPortal) {
-            landingPortal.classList.add('portal-fast-zooming');
-
-            setTimeout(() => {
-                landingPortal.classList.add('portal-dismissed');
-                landingPortal.classList.remove('portal-fast-zooming');
-
-                // Start Application Flow from Scene 0
-                if (singleScreenApp) {
-                    singleScreenApp.goToScene(0, 'init');
-                    singleScreenApp.isAutoPlaying = true;
-                    singleScreenApp.resumeTimer(true);
-                }
-            }, 1250);
-        }
-    }
-
-    if (chakraTrigger) {
-        chakraTrigger.addEventListener('click', (e) => {
-            e.stopPropagation();
-            enterDevotionalPortal();
-        });
-        chakraTrigger.addEventListener('keydown', (e) => {
-            if (e.key === 'Enter' || e.key === ' ') {
-                e.preventDefault();
-                e.stopPropagation();
-                enterDevotionalPortal();
-            }
-        });
-    }
-
-    if (chakraEnterBtn) {
-        chakraEnterBtn.addEventListener('click', (e) => {
-            e.stopPropagation();
-            enterDevotionalPortal();
-        });
-    }
-
-    if (sriChakraHandHint) {
-        sriChakraHandHint.addEventListener('click', (e) => {
-            e.stopPropagation();
-            enterDevotionalPortal();
-        });
-    }
-
-    // Replay Sri Chakra Portal on demand from top HUD
-    if (hudChakraBtn && landingPortal) {
-        hudChakraBtn.addEventListener('click', (e) => {
-            e.stopPropagation();
-            hasEnteredPortal = false;
-            landingPortal.classList.remove('portal-dismissed', 'portal-fast-zooming');
-            if (earphoneModalOverlay) {
-                earphoneModalOverlay.classList.add('notice-dismissed');
-            }
-            if (singleScreenApp) {
-                singleScreenApp.pauseTimer();
-            }
-            if (sound) {
-                sound.stopMusic();
-                if (sound.chakraAudio) {
-                    sound.chakraAudio.loop = false;
-                    sound.chakraAudio.addEventListener('ended', () => {
-                        const portal = document.getElementById('devotional-landing-portal');
-                        if (portal && !portal.classList.contains('portal-dismissed') && !hasEnteredPortal) {
-                            enterDevotionalPortal();
-                        }
-                    }, { once: true });
-                }
-                sound.playChakraAudio();
-            }
+            dismissWelcomeOverlayAndStartAudio();
         });
     }
 
